@@ -10305,6 +10305,17 @@
       "venue": "bioRxiv : the preprint server for biology",
       "source": "PubMed",
       "sent_at": "2026-11-28T05:16:04.686996+00:00"
+    },
+    "brain_image_all_methods_v3|0712c751c2de1b92": {
+      "paper_uid": "0712c751c2de1b92",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "MobileViT-UNet: a lightweight deep learning framework for accurate brain tumor segmentation in MRI scans",
+      "url": "https://doi.org/10.1186/s43055-026-01920-y",
+      "doi": "10.1186/s43055-026-01920-y",
+      "pmid": "",
+      "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
+      "source": "Crossref Top Journals",
+      "sent_at": "2026-11-29T04:15:00.339426+00:00"
     }
   },
   "sent_keys": {
@@ -14045,7 +14056,10 @@
     "brain_image_all_methods_v3|doi:10.64898/2026.11.17.767205": "brain_image_all_methods_v3|6864b6d2b3aca278",
     "brain_image_all_methods_v3|pmid:43100617": "brain_image_all_methods_v3|6864b6d2b3aca278",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43100617": "brain_image_all_methods_v3|6864b6d2b3aca278",
-    "brain_image_all_methods_v3|title:progmf progressive multimodal fusion and representation learning for incomplete neuroimaging data": "brain_image_all_methods_v3|6864b6d2b3aca278"
+    "brain_image_all_methods_v3|title:progmf progressive multimodal fusion and representation learning for incomplete neuroimaging data": "brain_image_all_methods_v3|6864b6d2b3aca278",
+    "brain_image_all_methods_v3|doi:10.1186/s43055-026-01920-y": "brain_image_all_methods_v3|0712c751c2de1b92",
+    "brain_image_all_methods_v3|url:https://doi.org/10.1186/s43055-026-01920-y": "brain_image_all_methods_v3|0712c751c2de1b92",
+    "brain_image_all_methods_v3|title:mobilevit unet a lightweight deep learning framework for accurate brain tumor segmentation in mri scans": "brain_image_all_methods_v3|0712c751c2de1b92"
   },
-  "updated_at": "2026-11-28T05:16:04.687159+00:00"
+  "updated_at": "2026-11-29T04:15:00.339555+00:00"
 }
