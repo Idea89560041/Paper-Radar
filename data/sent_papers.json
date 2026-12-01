@@ -10316,6 +10316,17 @@
       "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
       "source": "Crossref Top Journals",
       "sent_at": "2026-11-29T04:15:00.339426+00:00"
+    },
+    "brain_image_all_methods_v3|49b6b437d041149b": {
+      "paper_uid": "49b6b437d041149b",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Genetic-Prior-Guided PET synthesis from T1w-MRI via Conditional Diffusion Model.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112192/",
+      "doi": "10.1109/jbhi.2026.3758304",
+      "pmid": "43112192",
+      "venue": "IEEE journal of biomedical and health informatics",
+      "source": "PubMed",
+      "sent_at": "2026-12-01T12:39:30.332277+00:00"
     }
   },
   "sent_keys": {
@@ -14059,7 +14070,11 @@
     "brain_image_all_methods_v3|title:progmf progressive multimodal fusion and representation learning for incomplete neuroimaging data": "brain_image_all_methods_v3|6864b6d2b3aca278",
     "brain_image_all_methods_v3|doi:10.1186/s43055-026-01920-y": "brain_image_all_methods_v3|0712c751c2de1b92",
     "brain_image_all_methods_v3|url:https://doi.org/10.1186/s43055-026-01920-y": "brain_image_all_methods_v3|0712c751c2de1b92",
-    "brain_image_all_methods_v3|title:mobilevit unet a lightweight deep learning framework for accurate brain tumor segmentation in mri scans": "brain_image_all_methods_v3|0712c751c2de1b92"
+    "brain_image_all_methods_v3|title:mobilevit unet a lightweight deep learning framework for accurate brain tumor segmentation in mri scans": "brain_image_all_methods_v3|0712c751c2de1b92",
+    "brain_image_all_methods_v3|doi:10.1109/jbhi.2026.3758304": "brain_image_all_methods_v3|49b6b437d041149b",
+    "brain_image_all_methods_v3|pmid:43112192": "brain_image_all_methods_v3|49b6b437d041149b",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43112192": "brain_image_all_methods_v3|49b6b437d041149b",
+    "brain_image_all_methods_v3|title:genetic prior guided pet synthesis from t1w mri via conditional diffusion model": "brain_image_all_methods_v3|49b6b437d041149b"
   },
-  "updated_at": "2026-11-29T04:15:00.339555+00:00"
+  "updated_at": "2026-12-01T12:39:30.332357+00:00"
 }
