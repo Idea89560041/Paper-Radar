@@ -10327,6 +10327,28 @@
       "venue": "IEEE journal of biomedical and health informatics",
       "source": "PubMed",
       "sent_at": "2026-12-01T12:39:30.332277+00:00"
+    },
+    "brain_image_all_methods_v3|07cd9ebb21ba405a": {
+      "paper_uid": "07cd9ebb21ba405a",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Enhancing Brain Age Prediction with Neuroscientific Priors: A Brain State-oriented Representation Learning Method.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117864/",
+      "doi": "10.1109/jbhi.2026.3759347",
+      "pmid": "43117864",
+      "venue": "IEEE journal of biomedical and health informatics",
+      "source": "PubMed",
+      "sent_at": "2026-12-02T18:51:51.249298+00:00"
+    },
+    "brain_image_all_methods_v3|f199cdf9bdaa7eb4": {
+      "paper_uid": "f199cdf9bdaa7eb4",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120044/",
+      "doi": "10.1038/s41551-026-01830-4",
+      "pmid": "43120044",
+      "venue": "Nature biomedical engineering",
+      "source": "PubMed",
+      "sent_at": "2026-12-02T18:51:51.249298+00:00"
     }
   },
   "sent_keys": {
@@ -14074,7 +14096,15 @@
     "brain_image_all_methods_v3|doi:10.1109/jbhi.2026.3758304": "brain_image_all_methods_v3|49b6b437d041149b",
     "brain_image_all_methods_v3|pmid:43112192": "brain_image_all_methods_v3|49b6b437d041149b",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43112192": "brain_image_all_methods_v3|49b6b437d041149b",
-    "brain_image_all_methods_v3|title:genetic prior guided pet synthesis from t1w mri via conditional diffusion model": "brain_image_all_methods_v3|49b6b437d041149b"
+    "brain_image_all_methods_v3|title:genetic prior guided pet synthesis from t1w mri via conditional diffusion model": "brain_image_all_methods_v3|49b6b437d041149b",
+    "brain_image_all_methods_v3|doi:10.1109/jbhi.2026.3759347": "brain_image_all_methods_v3|07cd9ebb21ba405a",
+    "brain_image_all_methods_v3|pmid:43117864": "brain_image_all_methods_v3|07cd9ebb21ba405a",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43117864": "brain_image_all_methods_v3|07cd9ebb21ba405a",
+    "brain_image_all_methods_v3|title:enhancing brain age prediction with neuroscientific priors a brain state oriented representation learning method": "brain_image_all_methods_v3|07cd9ebb21ba405a",
+    "brain_image_all_methods_v3|doi:10.1038/s41551-026-01830-4": "brain_image_all_methods_v3|f199cdf9bdaa7eb4",
+    "brain_image_all_methods_v3|pmid:43120044": "brain_image_all_methods_v3|f199cdf9bdaa7eb4",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43120044": "brain_image_all_methods_v3|f199cdf9bdaa7eb4",
+    "brain_image_all_methods_v3|title:non invasive ai biomarker for detecting antidepressant exposure and supporting remote adherence monitoring": "brain_image_all_methods_v3|f199cdf9bdaa7eb4"
   },
-  "updated_at": "2026-12-01T12:39:30.332357+00:00"
+  "updated_at": "2026-12-02T18:51:51.249426+00:00"
 }
