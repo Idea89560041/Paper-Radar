@@ -10349,6 +10349,28 @@
       "venue": "Nature biomedical engineering",
       "source": "PubMed",
       "sent_at": "2026-12-02T18:51:51.249298+00:00"
+    },
+    "brain_image_all_methods_v3|9b1b10b399927e9e": {
+      "paper_uid": "9b1b10b399927e9e",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "CAHAL: Clinically Applicable resolution enHAncement for Low-resolution MRI scans.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125951/",
+      "doi": "10.1016/j.media.2026.104406",
+      "pmid": "43125951",
+      "venue": "Medical image analysis",
+      "source": "PubMed",
+      "sent_at": "2026-12-03T22:35:57.359869+00:00"
+    },
+    "brain_image_all_methods_v3|9f97d93915ff0be9": {
+      "paper_uid": "9f97d93915ff0be9",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130582/",
+      "doi": "10.1002/advs.79063",
+      "pmid": "43130582",
+      "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "source": "PubMed",
+      "sent_at": "2026-12-03T22:35:57.359869+00:00"
     }
   },
   "sent_keys": {
@@ -14104,7 +14126,15 @@
     "brain_image_all_methods_v3|doi:10.1038/s41551-026-01830-4": "brain_image_all_methods_v3|f199cdf9bdaa7eb4",
     "brain_image_all_methods_v3|pmid:43120044": "brain_image_all_methods_v3|f199cdf9bdaa7eb4",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43120044": "brain_image_all_methods_v3|f199cdf9bdaa7eb4",
-    "brain_image_all_methods_v3|title:non invasive ai biomarker for detecting antidepressant exposure and supporting remote adherence monitoring": "brain_image_all_methods_v3|f199cdf9bdaa7eb4"
+    "brain_image_all_methods_v3|title:non invasive ai biomarker for detecting antidepressant exposure and supporting remote adherence monitoring": "brain_image_all_methods_v3|f199cdf9bdaa7eb4",
+    "brain_image_all_methods_v3|doi:10.1016/j.media.2026.104406": "brain_image_all_methods_v3|9b1b10b399927e9e",
+    "brain_image_all_methods_v3|pmid:43125951": "brain_image_all_methods_v3|9b1b10b399927e9e",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43125951": "brain_image_all_methods_v3|9b1b10b399927e9e",
+    "brain_image_all_methods_v3|title:cahal clinically applicable resolution enhancement for low resolution mri scans": "brain_image_all_methods_v3|9b1b10b399927e9e",
+    "brain_image_all_methods_v3|doi:10.1002/advs.79063": "brain_image_all_methods_v3|9f97d93915ff0be9",
+    "brain_image_all_methods_v3|pmid:43130582": "brain_image_all_methods_v3|9f97d93915ff0be9",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43130582": "brain_image_all_methods_v3|9f97d93915ff0be9",
+    "brain_image_all_methods_v3|title:mri radiomics deep learning associates post resection survival with a proliferative immune attenuated phenotype in non small cell lung cancer brain metastases": "brain_image_all_methods_v3|9f97d93915ff0be9"
   },
-  "updated_at": "2026-12-02T18:51:51.249426+00:00"
+  "updated_at": "2026-12-03T22:35:57.360038+00:00"
 }
