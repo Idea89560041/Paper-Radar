@@ -10371,6 +10371,50 @@
       "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
       "source": "PubMed",
       "sent_at": "2026-12-03T22:35:57.359869+00:00"
+    },
+    "brain_image_all_methods_v3|b556c30e052253de": {
+      "paper_uid": "b556c30e052253de",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "ECDM: Efficient Collaborative Diffusion Model for Self-supervised Diffusion MRI Denoising.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131603/",
+      "doi": "10.1016/j.media.2026.104397",
+      "pmid": "43131603",
+      "venue": "Medical image analysis",
+      "source": "PubMed",
+      "sent_at": "2026-12-04T11:54:23.754724+00:00"
+    },
+    "brain_image_all_methods_v3|ed809df17caf5c62": {
+      "paper_uid": "ed809df17caf5c62",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "AI-based accurate multimodal 3D MRI-based brain stem substructure prediction using the DisHopCr-MFuNN-FCO framework",
+      "url": "https://doi.org/10.1186/s43055-026-01889-8",
+      "doi": "10.1186/s43055-026-01889-8",
+      "pmid": "",
+      "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
+      "source": "Crossref Top Journals",
+      "sent_at": "2026-12-04T11:54:23.754724+00:00"
+    },
+    "brain_image_all_methods_v3|782d1d35bf6f3dee": {
+      "paper_uid": "782d1d35bf6f3dee",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+      "url": "https://arxiv.org/abs/2612.04833v1",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "sent_at": "2026-12-04T11:54:23.754724+00:00"
+    },
+    "brain_image_all_methods_v3|5196808ca9d6e2ab": {
+      "paper_uid": "5196808ca9d6e2ab",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Generalizability of Self-Supervised Learning Methods for Brain Disorder Classification Using Resting-State fMRI.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131247/",
+      "doi": "10.1109/jbhi.2026.3760042",
+      "pmid": "43131247",
+      "venue": "IEEE journal of biomedical and health informatics",
+      "source": "PubMed",
+      "sent_at": "2026-12-04T11:54:23.754724+00:00"
     }
   },
   "sent_keys": {
@@ -14134,7 +14178,20 @@
     "brain_image_all_methods_v3|doi:10.1002/advs.79063": "brain_image_all_methods_v3|9f97d93915ff0be9",
     "brain_image_all_methods_v3|pmid:43130582": "brain_image_all_methods_v3|9f97d93915ff0be9",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43130582": "brain_image_all_methods_v3|9f97d93915ff0be9",
-    "brain_image_all_methods_v3|title:mri radiomics deep learning associates post resection survival with a proliferative immune attenuated phenotype in non small cell lung cancer brain metastases": "brain_image_all_methods_v3|9f97d93915ff0be9"
+    "brain_image_all_methods_v3|title:mri radiomics deep learning associates post resection survival with a proliferative immune attenuated phenotype in non small cell lung cancer brain metastases": "brain_image_all_methods_v3|9f97d93915ff0be9",
+    "brain_image_all_methods_v3|doi:10.1016/j.media.2026.104397": "brain_image_all_methods_v3|b556c30e052253de",
+    "brain_image_all_methods_v3|pmid:43131603": "brain_image_all_methods_v3|b556c30e052253de",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43131603": "brain_image_all_methods_v3|b556c30e052253de",
+    "brain_image_all_methods_v3|title:ecdm efficient collaborative diffusion model for self supervised diffusion mri denoising": "brain_image_all_methods_v3|b556c30e052253de",
+    "brain_image_all_methods_v3|doi:10.1186/s43055-026-01889-8": "brain_image_all_methods_v3|ed809df17caf5c62",
+    "brain_image_all_methods_v3|url:https://doi.org/10.1186/s43055-026-01889-8": "brain_image_all_methods_v3|ed809df17caf5c62",
+    "brain_image_all_methods_v3|title:ai based accurate multimodal 3d mri based brain stem substructure prediction using the dishopcr mfunn fco framework": "brain_image_all_methods_v3|ed809df17caf5c62",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.04833v1": "brain_image_all_methods_v3|782d1d35bf6f3dee",
+    "brain_image_all_methods_v3|title:a generalist world model of human anatomy from sparse medical observations": "brain_image_all_methods_v3|782d1d35bf6f3dee",
+    "brain_image_all_methods_v3|doi:10.1109/jbhi.2026.3760042": "brain_image_all_methods_v3|5196808ca9d6e2ab",
+    "brain_image_all_methods_v3|pmid:43131247": "brain_image_all_methods_v3|5196808ca9d6e2ab",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43131247": "brain_image_all_methods_v3|5196808ca9d6e2ab",
+    "brain_image_all_methods_v3|title:generalizability of self supervised learning methods for brain disorder classification using resting state fmri": "brain_image_all_methods_v3|5196808ca9d6e2ab"
   },
-  "updated_at": "2026-12-03T22:35:57.360038+00:00"
+  "updated_at": "2026-12-04T11:54:23.755012+00:00"
 }
