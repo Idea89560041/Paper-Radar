@@ -10415,6 +10415,39 @@
       "venue": "IEEE journal of biomedical and health informatics",
       "source": "PubMed",
       "sent_at": "2026-12-04T11:54:23.754724+00:00"
+    },
+    "brain_image_all_methods_v3|c0ea42260cbf802b": {
+      "paper_uid": "c0ea42260cbf802b",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Progressive Dose-Gradient Guided Image Fusion Network for Standard-Dose CE-MRI Synthesis from 5% Gadolinium Dose.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138101/",
+      "doi": "10.1109/tmi.2026.3760561",
+      "pmid": "43138101",
+      "venue": "IEEE transactions on medical imaging",
+      "source": "PubMed",
+      "sent_at": "2026-12-05T04:59:56.524616+00:00"
+    },
+    "brain_image_all_methods_v3|b143509919ce169e": {
+      "paper_uid": "b143509919ce169e",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Diagnosing source-nested label confounding in pooled biological data.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134347/",
+      "doi": "",
+      "pmid": "43134347",
+      "venue": "ArXiv",
+      "source": "PubMed",
+      "sent_at": "2026-12-05T04:59:56.524616+00:00"
+    },
+    "brain_image_all_methods_v3|f73a74f427e8d236": {
+      "paper_uid": "f73a74f427e8d236",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134748/",
+      "doi": "",
+      "pmid": "43134748",
+      "venue": "ArXiv",
+      "source": "PubMed",
+      "sent_at": "2026-12-05T04:59:56.524616+00:00"
     }
   },
   "sent_keys": {
@@ -14191,7 +14224,17 @@
     "brain_image_all_methods_v3|doi:10.1109/jbhi.2026.3760042": "brain_image_all_methods_v3|5196808ca9d6e2ab",
     "brain_image_all_methods_v3|pmid:43131247": "brain_image_all_methods_v3|5196808ca9d6e2ab",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43131247": "brain_image_all_methods_v3|5196808ca9d6e2ab",
-    "brain_image_all_methods_v3|title:generalizability of self supervised learning methods for brain disorder classification using resting state fmri": "brain_image_all_methods_v3|5196808ca9d6e2ab"
+    "brain_image_all_methods_v3|title:generalizability of self supervised learning methods for brain disorder classification using resting state fmri": "brain_image_all_methods_v3|5196808ca9d6e2ab",
+    "brain_image_all_methods_v3|doi:10.1109/tmi.2026.3760561": "brain_image_all_methods_v3|c0ea42260cbf802b",
+    "brain_image_all_methods_v3|pmid:43138101": "brain_image_all_methods_v3|c0ea42260cbf802b",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43138101": "brain_image_all_methods_v3|c0ea42260cbf802b",
+    "brain_image_all_methods_v3|title:progressive dose gradient guided image fusion network for standard dose ce mri synthesis from 5 gadolinium dose": "brain_image_all_methods_v3|c0ea42260cbf802b",
+    "brain_image_all_methods_v3|pmid:43134347": "brain_image_all_methods_v3|b143509919ce169e",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43134347": "brain_image_all_methods_v3|b143509919ce169e",
+    "brain_image_all_methods_v3|title:diagnosing source nested label confounding in pooled biological data": "brain_image_all_methods_v3|b143509919ce169e",
+    "brain_image_all_methods_v3|pmid:43134748": "brain_image_all_methods_v3|f73a74f427e8d236",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43134748": "brain_image_all_methods_v3|f73a74f427e8d236",
+    "brain_image_all_methods_v3|title:fast brain a flow aligned spatio temporal surrogate brain model": "brain_image_all_methods_v3|f73a74f427e8d236"
   },
-  "updated_at": "2026-12-04T11:54:23.755012+00:00"
+  "updated_at": "2026-12-05T04:59:56.524805+00:00"
 }
