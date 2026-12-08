@@ -10448,6 +10448,50 @@
       "venue": "ArXiv",
       "source": "PubMed",
       "sent_at": "2026-12-05T04:59:56.524616+00:00"
+    },
+    "brain_image_all_methods_v3|3f16188bb701c8a3": {
+      "paper_uid": "3f16188bb701c8a3",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Glioma characterization via radiomics analysis: a two-center brain MRI intensity harmonization through generative U-Net.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147479/",
+      "doi": "10.1186/s41747-026-00853-5",
+      "pmid": "43147479",
+      "venue": "European radiology experimental",
+      "source": "PubMed",
+      "sent_at": "2026-12-08T08:54:20.483430+00:00"
+    },
+    "brain_image_all_methods_v3|570e744c0181165d": {
+      "paper_uid": "570e744c0181165d",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Optimizing biophysical large-scale brain circuit models with deep neural networks",
+      "url": "https://doi.org/10.1038/s41592-026-03292-7",
+      "doi": "10.1038/s41592-026-03292-7",
+      "pmid": "",
+      "venue": "Nature Methods",
+      "source": "Crossref Top Journals",
+      "sent_at": "2026-12-08T08:54:20.483430+00:00"
+    },
+    "brain_image_all_methods_v3|45da3e41103a6b64": {
+      "paper_uid": "45da3e41103a6b64",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Gene-Modulated Network Diffusion for Improved Modeling of Amyloid-$\\beta$ Spread in Alzheimer's Disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147761/",
+      "doi": "10.1109/jbhi.2026.3761314",
+      "pmid": "43147761",
+      "venue": "IEEE journal of biomedical and health informatics",
+      "source": "PubMed",
+      "sent_at": "2026-12-08T08:54:20.483430+00:00"
+    },
+    "brain_image_all_methods_v3|edb4dc3f485d596a": {
+      "paper_uid": "edb4dc3f485d596a",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis",
+      "url": "https://arxiv.org/abs/2612.09309v1",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "sent_at": "2026-12-08T08:54:20.483430+00:00"
     }
   },
   "sent_keys": {
@@ -14234,7 +14278,20 @@
     "brain_image_all_methods_v3|title:diagnosing source nested label confounding in pooled biological data": "brain_image_all_methods_v3|b143509919ce169e",
     "brain_image_all_methods_v3|pmid:43134748": "brain_image_all_methods_v3|f73a74f427e8d236",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43134748": "brain_image_all_methods_v3|f73a74f427e8d236",
-    "brain_image_all_methods_v3|title:fast brain a flow aligned spatio temporal surrogate brain model": "brain_image_all_methods_v3|f73a74f427e8d236"
+    "brain_image_all_methods_v3|title:fast brain a flow aligned spatio temporal surrogate brain model": "brain_image_all_methods_v3|f73a74f427e8d236",
+    "brain_image_all_methods_v3|doi:10.1186/s41747-026-00853-5": "brain_image_all_methods_v3|3f16188bb701c8a3",
+    "brain_image_all_methods_v3|pmid:43147479": "brain_image_all_methods_v3|3f16188bb701c8a3",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43147479": "brain_image_all_methods_v3|3f16188bb701c8a3",
+    "brain_image_all_methods_v3|title:glioma characterization via radiomics analysis a two center brain mri intensity harmonization through generative u net": "brain_image_all_methods_v3|3f16188bb701c8a3",
+    "brain_image_all_methods_v3|doi:10.1038/s41592-026-03292-7": "brain_image_all_methods_v3|570e744c0181165d",
+    "brain_image_all_methods_v3|url:https://doi.org/10.1038/s41592-026-03292-7": "brain_image_all_methods_v3|570e744c0181165d",
+    "brain_image_all_methods_v3|title:optimizing biophysical large scale brain circuit models with deep neural networks": "brain_image_all_methods_v3|570e744c0181165d",
+    "brain_image_all_methods_v3|doi:10.1109/jbhi.2026.3761314": "brain_image_all_methods_v3|45da3e41103a6b64",
+    "brain_image_all_methods_v3|pmid:43147761": "brain_image_all_methods_v3|45da3e41103a6b64",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43147761": "brain_image_all_methods_v3|45da3e41103a6b64",
+    "brain_image_all_methods_v3|title:gene modulated network diffusion for improved modeling of amyloid beta spread in alzheimer s disease": "brain_image_all_methods_v3|45da3e41103a6b64",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.09309v1": "brain_image_all_methods_v3|edb4dc3f485d596a",
+    "brain_image_all_methods_v3|title:all strong chess ais are alike evidence for the platonic representation hypothesis": "brain_image_all_methods_v3|edb4dc3f485d596a"
   },
-  "updated_at": "2026-12-05T04:59:56.524805+00:00"
+  "updated_at": "2026-12-08T08:54:20.483711+00:00"
 }
