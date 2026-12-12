@@ -10492,6 +10492,28 @@
       "venue": "arXiv",
       "source": "arXiv",
       "sent_at": "2026-12-08T08:54:20.483430+00:00"
+    },
+    "brain_image_all_methods_v3|15a334f18c388567": {
+      "paper_uid": "15a334f18c388567",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis",
+      "url": "https://doi.org/10.1038/s41746-026-03516-2",
+      "doi": "10.1038/s41746-026-03516-2",
+      "pmid": "",
+      "venue": "npj Digital Medicine",
+      "source": "Crossref Top Journals",
+      "sent_at": "2026-12-12T12:45:08.232637+00:00"
+    },
+    "brain_image_all_methods_v3|7328b6cb69eff512": {
+      "paper_uid": "7328b6cb69eff512",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Vision-Language-guided Granularity Alignment and balanced fusion for multimodal brain data.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171995/",
+      "doi": "10.1016/j.media.2026.104423",
+      "pmid": "43171995",
+      "venue": "Medical image analysis",
+      "source": "PubMed",
+      "sent_at": "2026-12-12T12:45:08.232637+00:00"
     }
   },
   "sent_keys": {
@@ -14291,7 +14313,14 @@
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43147761": "brain_image_all_methods_v3|45da3e41103a6b64",
     "brain_image_all_methods_v3|title:gene modulated network diffusion for improved modeling of amyloid beta spread in alzheimer s disease": "brain_image_all_methods_v3|45da3e41103a6b64",
     "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.09309v1": "brain_image_all_methods_v3|edb4dc3f485d596a",
-    "brain_image_all_methods_v3|title:all strong chess ais are alike evidence for the platonic representation hypothesis": "brain_image_all_methods_v3|edb4dc3f485d596a"
+    "brain_image_all_methods_v3|title:all strong chess ais are alike evidence for the platonic representation hypothesis": "brain_image_all_methods_v3|edb4dc3f485d596a",
+    "brain_image_all_methods_v3|doi:10.1038/s41746-026-03516-2": "brain_image_all_methods_v3|15a334f18c388567",
+    "brain_image_all_methods_v3|url:https://doi.org/10.1038/s41746-026-03516-2": "brain_image_all_methods_v3|15a334f18c388567",
+    "brain_image_all_methods_v3|title:deep unsupervised anomaly detection in structural brain mri large scale benchmarking and bias analysis": "brain_image_all_methods_v3|15a334f18c388567",
+    "brain_image_all_methods_v3|doi:10.1016/j.media.2026.104423": "brain_image_all_methods_v3|7328b6cb69eff512",
+    "brain_image_all_methods_v3|pmid:43171995": "brain_image_all_methods_v3|7328b6cb69eff512",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43171995": "brain_image_all_methods_v3|7328b6cb69eff512",
+    "brain_image_all_methods_v3|title:vision language guided granularity alignment and balanced fusion for multimodal brain data": "brain_image_all_methods_v3|7328b6cb69eff512"
   },
-  "updated_at": "2026-12-08T08:54:20.483711+00:00"
+  "updated_at": "2026-12-12T12:45:08.232756+00:00"
 }
