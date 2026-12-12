@@ -10514,6 +10514,72 @@
       "venue": "Medical image analysis",
       "source": "PubMed",
       "sent_at": "2026-12-12T12:45:08.232637+00:00"
+    },
+    "brain_image_all_methods_v3|2356355847796bc3": {
+      "paper_uid": "2356355847796bc3",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Vox-MMSD: Voxel-Wise Multi-Scale and Multi-Modal Self-Distillation for Self-Supervised Brain Tumor Segmentation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40705573/",
+      "doi": "10.1109/jbhi.2025.3592116",
+      "pmid": "40705573",
+      "venue": "IEEE journal of biomedical and health informatics",
+      "source": "PubMed",
+      "sent_at": "2026-12-12T13:04:59.751722+00:00"
+    },
+    "brain_image_all_methods_v3|6052207e0ed46943": {
+      "paper_uid": "6052207e0ed46943",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "url": "https://arxiv.org/abs/2612.11222",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-12T13:04:59.751722+00:00"
+    },
+    "brain_image_all_methods_v3|a8c8e64ec7f7692c": {
+      "paper_uid": "a8c8e64ec7f7692c",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Agentic Geometric Perception",
+      "url": "https://arxiv.org/abs/2612.06322",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-12T13:04:59.751722+00:00"
+    },
+    "brain_image_all_methods_v3|6fe5ba4a0575992e": {
+      "paper_uid": "6fe5ba4a0575992e",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "url": "https://arxiv.org/abs/2612.03216",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-12T13:04:59.751722+00:00"
+    },
+    "brain_image_all_methods_v3|33db110e02ab98df": {
+      "paper_uid": "33db110e02ab98df",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "url": "https://arxiv.org/abs/2612.17335",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-12T13:04:59.751722+00:00"
+    },
+    "brain_image_all_methods_v3|d092ad0bc0abc26f": {
+      "paper_uid": "d092ad0bc0abc26f",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "url": "https://arxiv.org/abs/2612.11333",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-12T13:04:59.751722+00:00"
     }
   },
   "sent_keys": {
@@ -14320,7 +14386,21 @@
     "brain_image_all_methods_v3|doi:10.1016/j.media.2026.104423": "brain_image_all_methods_v3|7328b6cb69eff512",
     "brain_image_all_methods_v3|pmid:43171995": "brain_image_all_methods_v3|7328b6cb69eff512",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43171995": "brain_image_all_methods_v3|7328b6cb69eff512",
-    "brain_image_all_methods_v3|title:vision language guided granularity alignment and balanced fusion for multimodal brain data": "brain_image_all_methods_v3|7328b6cb69eff512"
+    "brain_image_all_methods_v3|title:vision language guided granularity alignment and balanced fusion for multimodal brain data": "brain_image_all_methods_v3|7328b6cb69eff512",
+    "brain_image_all_methods_v3|doi:10.1109/jbhi.2025.3592116": "brain_image_all_methods_v3|2356355847796bc3",
+    "brain_image_all_methods_v3|pmid:40705573": "brain_image_all_methods_v3|2356355847796bc3",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/40705573": "brain_image_all_methods_v3|2356355847796bc3",
+    "brain_image_all_methods_v3|title:vox mmsd voxel wise multi scale and multi modal self distillation for self supervised brain tumor segmentation": "brain_image_all_methods_v3|2356355847796bc3",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.11222": "brain_image_all_methods_v3|6052207e0ed46943",
+    "brain_image_all_methods_v3|title:seoul drive model turning real world streets into programmable driving worlds": "brain_image_all_methods_v3|6052207e0ed46943",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.06322": "brain_image_all_methods_v3|a8c8e64ec7f7692c",
+    "brain_image_all_methods_v3|title:agentic geometric perception": "brain_image_all_methods_v3|a8c8e64ec7f7692c",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.03216": "brain_image_all_methods_v3|6fe5ba4a0575992e",
+    "brain_image_all_methods_v3|title:beers unlocking pixel space generation in pretrained vision language model": "brain_image_all_methods_v3|6fe5ba4a0575992e",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.17335": "brain_image_all_methods_v3|33db110e02ab98df",
+    "brain_image_all_methods_v3|title:feed forward long sequence streaming 3d gaussian splatting with token memory retrieval": "brain_image_all_methods_v3|33db110e02ab98df",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.11333": "brain_image_all_methods_v3|d092ad0bc0abc26f",
+    "brain_image_all_methods_v3|title:streamapd self improving offline video llms for online interaction via agentic policy distillation": "brain_image_all_methods_v3|d092ad0bc0abc26f"
   },
-  "updated_at": "2026-12-12T12:45:08.232756+00:00"
+  "updated_at": "2026-12-12T13:04:59.751915+00:00"
 }
