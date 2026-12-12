@@ -2,7 +2,7 @@
 
 This repository powers a daily GitHub Pages dashboard for recent brain image, neuroimage, and high-value medical imaging papers.
 
-A separate CV Hot Ideas section adds at most two previously unseen CVPR/ICCV/ECCV papers per Hong Kong calendar day in normal daily mode. Only the current calendar year's conference papers are eligible; the year advances automatically. It uses official proceedings, official awards or at least 100 OpenAlex citations, and selected transferable method topics. Citation count is a popularity proxy, not a real-time trend ranking. Each paper includes a medical-imaging transfer hypothesis. If no qualifying paper is found, the section stays empty.
+CV Hot Ideas adds up to five previously unseen papers per Hong Kong calendar day. It draws from current-year CVPR, ICCV, or ECCV proceedings and arXiv preprints from the past 14 days with at least 10 Hugging Face community votes. It prioritizes visual self-improvement, test-time adaptation, continual learning, and world models. Each pick includes a medical-imaging transfer hypothesis.
 
 Brain World Models is a dedicated topic covering AI models for brain-state prediction, brain activity simulation, neural dynamics, and fMRI or other neuroimaging time series.
 

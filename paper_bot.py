@@ -62,6 +62,7 @@ class Paper:
     doi: Optional[str] = None
     cv_hotspot: bool = False
     popularity_evidence: str = ""
+    community_votes: int = 0
 
     def uid(self) -> str:
         for key in self.dedupe_keys():
@@ -836,11 +837,20 @@ def score_paper(paper: Paper, cfg: Dict[str, Any]) -> Paper:
     method_text = " ".join([paper.title or "", paper.abstract or "", paper.tldr or ""]).lower()
     if paper.cv_hotspot:
         from cv_hotspots import is_official_paper
-        if not is_official_paper(paper.url) or not paper.popularity_evidence:
+        community_preprint = paper.community_votes > 0 and re.fullmatch(
+            r"https://arxiv\.org/abs/\d{4}\.\d{4,5}", paper.url
+        )
+        if not (community_preprint or is_official_paper(paper.url)) or not paper.popularity_evidence:
             paper.score = -999.0
             paper.reasons = ["unverified-cv-hotspot"]
             return paper
-        paper.score = round(35.0 + min(20.0, (paper.citation_count or 0) / 30.0), 2)
+        if community_preprint:
+            published = parse_date(paper.published_date)
+            today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
+            age = (today - published).days if published else 14
+            paper.score = round(38.0 + max(0, 14 - age) + min(20, paper.community_votes / 5), 2)
+        else:
+            paper.score = round(35.0 + min(20.0, (paper.citation_count or 0) / 30.0), 2)
         paper.reasons = [f"CV hotspot: {paper.query}", paper.popularity_evidence]
         return paper
     has_method_focus = any(contains_term(method_text, str(keyword)) for keyword in ai_terms)
@@ -962,7 +972,7 @@ VENUE_CATEGORY_LABELS = {
 }
 
 VENUE_CATEGORY_DESCRIPTIONS = {
-    "cv_hotspot": "Selected CVPR / ICCV / ECCV methods with award or citation evidence. Medical transfer ideas are hypotheses to test.",
+    "cv_hotspot": "Current-year CV conferences and recent arXiv preprints. Medical transfer ideas are hypotheses to test.",
     "flagship_main": "Nature, Science, and Cell main journals.",
     "flagship_subjournal": "Nature, Communications, npj, Science, Cell, and Lancet family journals.",
     "flagship": "Nature, Communications, npj, Science, Cell, and Lancet family journals.",
@@ -1445,7 +1455,17 @@ def select_diverse_papers(papers: List[Paper], cfg: Dict[str, Any]) -> List[Pape
         category_counts[category] = category_counts.get(category, 0) + 1
         return True
 
-    for paper in [item for item in papers if item.cv_hotspot]:
+    cv_papers = [paper for paper in papers if paper.cv_hotspot]
+    for topic in cfg.get("cv_hotspots", {}).get("topics", []):
+        if topic.get("priority"):
+            candidate = next((paper for paper in cv_papers if paper.query == topic["name"]), None)
+            if candidate:
+                add(candidate, strict=False)
+    cv_methods = {paper.query for paper in selected if paper.cv_hotspot}
+    for paper in cv_papers:
+        if paper.query not in cv_methods and add(paper, strict=False):
+            cv_methods.add(paper.query)
+    for paper in cv_papers:
         add(paper, strict=False)
 
     preprints = [paper for paper in papers if classify_venue_category(paper, cfg) == "preprint"]
@@ -2239,6 +2259,7 @@ def fetch_score_sort_papers(cfg: Dict[str, Any]) -> List[Paper]:
     diagnostics["raw_count"] = len(papers)
     if not papers:
         raise RuntimeError("All sources returned zero records; refusing to publish an empty replacement site.")
+    papers.sort(key=lambda paper: (paper.cv_hotspot, paper.community_votes), reverse=True)
     papers = [score_paper(paper, cfg) for paper in dedupe(papers)]
     diagnostics["unique_count"] = len(papers)
     min_score = float(cfg.get("scoring", {}).get("min_score", 8))

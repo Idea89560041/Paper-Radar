@@ -11,7 +11,7 @@ site:
   title: "Brain Image / Neuroimage Paper Radar"
   output_dir: site
   max_papers: 35
-  max_cv_hotspots: 2
+  max_cv_hotspots: 5
   use_sent_state: true
   min_preprints: 2
   max_per_topic: 12
@@ -27,13 +27,22 @@ site:
 cv_hotspots:
   enabled: true
   max_runtime_seconds: 160
-  max_candidates: 12
+  max_candidates: 24
   min_citations: 100
+  community_min_votes: 10
   award_sources:
     - https://cvpr.thecvf.com/Conferences/{year}/News/Best_Papers
     - https://www.thecvf.com/?page_id=413
     - https://www.ecva.net/awards.php
   topics:
+    - name: Visual self-improvement and adaptation
+      priority: true
+      terms: ["recursive self-improvement", "self-evolving", "self-improving", "self-distillation", "test-time adaptation", "test-time training", "continual learning", "online adaptation"]
+      medical_transfer: "\u5c1d\u8bd5\u7528\u53ef\u9a8c\u8bc1\u7684\u89e3\u5256\u7ea6\u675f\u751f\u6210\u4f2a\u6807\u7b7e\uff0c\u7814\u7a76 brain MRI \u6a21\u578b\u5982\u4f55\u5728\u65b0\u626b\u63cf\u534f\u8bae\u4e0a\u8fed\u4ee3\u6539\u8fdb\uff0c\u5e76\u7528\u72ec\u7acb\u4e2d\u5fc3\u68c0\u9a8c\u6f02\u79fb\u548c\u9057\u5fd8\u3002"
+    - name: Visual world models
+      priority: true
+      terms: ["world model", "world action model", "latent dynamics", "video prediction", "predictive world"]
+      medical_transfer: "\u5c1d\u8bd5\u5c06\u89c6\u89c9\u72b6\u6001\u8f6c\u79fb\u8fc1\u79fb\u5230\u7eb5\u5411 MRI/PET\uff0c\u7528\u771f\u5b9e\u968f\u8bbf\u68c0\u9a8c\u75c5\u7076\u4fdd\u771f\u548c\u9884\u6d4b\u4e0d\u786e\u5b9a\u6027\u3002"
     - name: Promptable segmentation
       terms: ["segment anything", "promptable", "open-vocabulary segmentation", "open vocabulary segmentation"]
       medical_transfer: "尝试用点、框或文本提示分割脑区与病灶，评估少标注和跨医院泛化。"
@@ -93,6 +102,7 @@ research_profile:
     - "brain gut microbiome Alzheimer dementia neuroimaging machine learning"
 
   pubmed_queries:
+    - '(brain[Title/Abstract] OR neuroimaging[Title/Abstract]) AND (MRI[Title/Abstract] OR fMRI[Title/Abstract] OR dMRI[Title/Abstract]) AND ("test-time adaptation"[Title/Abstract] OR "test-time training"[Title/Abstract] OR "continual learning"[Title/Abstract] OR "self-distillation"[Title/Abstract] OR "recursive self-improvement"[Title/Abstract] OR "self-evolving"[Title/Abstract])'
     - '("diffusion MRI"[Title/Abstract] OR "diffusion magnetic resonance imaging"[Title/Abstract] OR dMRI[Title/Abstract] OR DTI[Title/Abstract] OR "diffusion tensor imaging"[Title/Abstract] OR "diffusion kurtosis imaging"[Title/Abstract] OR NODDI[Title/Abstract]) AND (diagnosis[Title/Abstract] OR diagnostic[Title/Abstract] OR classification[Title/Abstract] OR prediction[Title/Abstract] OR prognosis[Title/Abstract]) AND ("deep learning"[Title/Abstract] OR "machine learning"[Title/Abstract] OR transformer[Title/Abstract] OR "neural network"[Title/Abstract] OR "artificial intelligence"[Title/Abstract]) AND (brain[Title/Abstract] OR cerebral[Title/Abstract] OR neuroimaging[Title/Abstract] OR "white matter"[Title/Abstract] OR neurological[Title/Abstract])'
     - '("world model"[Title/Abstract] OR "world models"[Title/Abstract] OR "world-model"[Title/Abstract]) AND (brain[Title/Abstract] OR neural[Title/Abstract] OR neuroimaging[Title/Abstract] OR fMRI[Title/Abstract])'
     - '("diffusion MRI"[Title/Abstract] OR "diffusion magnetic resonance imaging"[Title/Abstract] OR dMRI[Title/Abstract] OR DTI[Title/Abstract] OR "diffusion tensor imaging"[Title/Abstract]) AND (segmentation[Title/Abstract] OR parcellation[Title/Abstract] OR "tract segmentation"[Title/Abstract] OR "tract parcellation"[Title/Abstract] OR "bundle segmentation"[Title/Abstract] OR "fiber tract segmentation"[Title/Abstract] OR "fibre tract segmentation"[Title/Abstract]) AND (brain[Title/Abstract] OR cerebral[Title/Abstract] OR neuroimaging[Title/Abstract] OR "white matter"[Title/Abstract])'
@@ -192,7 +202,7 @@ research_profile:
 sources:
   pubmed:
     enabled: true
-    max_queries: 28
+    max_queries: 30
     max_results_per_query: 45
     sleep_seconds: 0.55
     timeout_seconds: 12
@@ -529,6 +539,11 @@ scoring:
   diffusion_mri_diagnosis_boost: 12
   # AI evidence must come from the paper's own title or abstract.
   ai_required_any:
+    - test-time adaptation
+    - test-time training
+    - continual learning
+    - self-distillation
+    - recursive self-improvement
     - brain world model
     - brain world models
     - neural world model

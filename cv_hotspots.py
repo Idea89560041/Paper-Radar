@@ -81,6 +81,52 @@ def current_conference_catalogs(year):
     return catalogs
 
 
+def fetch_community_papers(bot, settings, today, deadline):
+    papers = []
+    for offset in range(14):
+        if time.monotonic() >= deadline:
+            break
+        date = today - dt.timedelta(days=offset)
+        try:
+            entries = bot.requests_get_json("https://huggingface.co/api/daily_papers",
+                                            params={"date": date.isoformat(), "limit": 100}, timeout=6)
+        except Exception:
+            print("[warn] Community papers feed unavailable; using conference sources.", file=sys.stderr)
+            break
+        for entry in entries:
+            record = entry.get("paper", {})
+            paper_id = record.get("id", "")
+            title = bot.clean_text(record.get("title"))
+            abstract = bot.clean_text(record.get("summary"))
+            published = bot.parse_date(record.get("publishedAt") or entry.get("publishedAt"))
+            votes = record.get("upvotes") or 0
+            if not (re.fullmatch(r"\d{4}\.\d{4,5}", paper_id) and title and abstract and published):
+                continue
+            if not 0 <= (today - published).days < 14 or votes < settings.get("community_min_votes", 10):
+                continue
+            text = f"{title} {abstract}"
+            if not re.search(r"\b(?:vision|visual|images?|imaging|video|mri|neuroimaging|segmentation)\b", text, re.I):
+                continue
+            if re.search(r"\b(?:survey|roadmap|position paper|literature review)\b", title, re.I):
+                continue
+            topic = matching_topic(title, settings["topics"])
+            if not topic:
+                # Match the proposed method, not a passing reference in the abstract.
+                claims = re.findall(r"\bwe (?:introduce|propose|present|develop)\b[^.]+", abstract, re.I)
+                topic = matching_topic(" ".join(claims), settings["topics"])
+            if not topic:
+                continue
+            papers.append(bot.Paper(
+                source="Hugging Face Daily Papers", title=title,
+                authors=[a["name"] for a in record.get("authors", [])[:8] if a.get("name")],
+                abstract=abstract, url=f"https://arxiv.org/abs/{paper_id}", published_date=published.isoformat(),
+                query=topic["name"], venue="arXiv (preprint)", cv_hotspot=True, community_votes=votes,
+                popularity_evidence=f"Hugging Face upvotes={votes}: https://huggingface.co/papers/{paper_id}",
+                ai_summary="\u8fc1\u79fb\u60f3\u6cd5\uff08\u5f85\u9a8c\u8bc1\uff09\uff1a" + topic["medical_transfer"],
+            ))
+    return papers
+
+
 def fetch_cv_hotspots(cfg):
     # Lazy import keeps the main bot's Paper and HTTP helpers shared.
     import paper_bot as bot
@@ -99,7 +145,7 @@ def fetch_cv_hotspots(cfg):
         local_today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
         sent_today = 0
         for record in state.get("sent_ids", {}).values():
-            if record.get("source") != "CVF Hot Ideas" or record.get("state_namespace", "") != namespace:
+            if record.get("source") not in {"CVF Hot Ideas", "Hugging Face Daily Papers"} or record.get("state_namespace", "") != namespace:
                 continue
             try:
                 sent_date = dt.datetime.fromisoformat(record["sent_at"]).astimezone(dt.timezone(dt.timedelta(hours=8))).date()
@@ -111,6 +157,7 @@ def fetch_cv_hotspots(cfg):
         if not remaining:
             return []
     year = today.year
+    community = fetch_community_papers(bot, settings, today, min(deadline, time.monotonic() + 45))
     catalogs = current_conference_catalogs(year)
     awards = []
     for award_url in settings.get("award_sources", []):
@@ -194,4 +241,4 @@ def fetch_cv_hotspots(cfg):
         except Exception:
             print("[warn] CV paper metadata unavailable; candidate skipped.", file=sys.stderr)
     print(f"[info] CV hotspot evidence filter: {len(candidates)} topic candidates, {len(papers)} verified popular papers.", flush=True)
-    return papers
+    return papers + community

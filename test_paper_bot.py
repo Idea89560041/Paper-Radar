@@ -24,7 +24,7 @@ class RetrievalTests(unittest.TestCase):
             )
             self.assertGreaterEqual(bot.score_paper(paper, cfg).score, cfg["scoring"]["min_score"])
             papers.append(paper)
-        self.assertEqual(len(bot.select_diverse_papers(papers, cfg)), 2)
+        self.assertEqual(len(bot.select_diverse_papers(papers, cfg)), 5)
         cfg["site"]["max_cv_hotspots"] = 0
         self.assertEqual(bot.select_diverse_papers(papers, cfg), [])
         papers[0].popularity_evidence = ""
@@ -46,12 +46,28 @@ class RetrievalTests(unittest.TestCase):
         cfg = bot.load_config("config.yaml")
         now = bot.dt.datetime.now(bot.dt.timezone.utc).isoformat()
         state = {"sent_ids": {str(i): {"source": "CVF Hot Ideas",
-                 "state_namespace": bot.state_namespace(cfg), "sent_at": now} for i in range(2)}}
+                 "state_namespace": bot.state_namespace(cfg), "sent_at": now} for i in range(5)}}
         with patch.object(bot, "load_state", return_value=state), \
                 patch.object(bot, "requests_get_text") as get:
             self.assertEqual(fetch_cv_hotspots(cfg), [])
             get.assert_not_called()
         self.assertEqual(cfg["_cv_remaining_today"], 0)
+
+    def test_recent_visual_self_improvement_preprint_passes_without_mri(self):
+        import time
+        from cv_hotspots import fetch_community_papers
+
+        cfg = bot.load_config("config.yaml")
+        today = bot.dt.datetime.now(bot.dt.timezone(bot.dt.timedelta(hours=8))).date()
+        paper = {"id": "2612.12345", "title": "Self-improving visual segmentation",
+                 "summary": "A visual model learns from its own segmentation predictions.",
+                 "publishedAt": today.isoformat(), "upvotes": 25}
+        stale = dict(paper, id="2611.12345", publishedAt=(today - bot.dt.timedelta(days=20)).isoformat())
+        with patch.object(bot, "requests_get_json", side_effect=[[{"paper": paper}, {"paper": stale}]] + [[]] * 13):
+            results = fetch_community_papers(bot, cfg["cv_hotspots"], today, time.monotonic() + 5)
+        self.assertEqual(len(results), 1)
+        self.assertIn("preprint", results[0].venue)
+        self.assertGreater(bot.score_paper(results[0], cfg).score, cfg["scoring"]["min_score"])
 
     def test_diffusion_mri_diagnosis_and_removed_disease_topics(self):
         cfg = bot.load_config("config.yaml")
