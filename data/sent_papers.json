@@ -10580,6 +10580,72 @@
       "venue": "arXiv (preprint)",
       "source": "Hugging Face Daily Papers",
       "sent_at": "2026-12-12T13:04:59.751722+00:00"
+    },
+    "brain_image_all_methods_v3|f076fee1ed3ab5d2": {
+      "paper_uid": "f076fee1ed3ab5d2",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Structural brain alterations and lateralization patterns as MRI biomarkers of Parkinson’s disease using deep learning based automatic parcellation",
+      "url": "https://doi.org/10.1007/s42058-026-00237-z",
+      "doi": "10.1007/s42058-026-00237-z",
+      "pmid": "",
+      "venue": "Chinese Journal of Academic Radiology",
+      "source": "Crossref Top Journals",
+      "sent_at": "2026-12-13T10:34:24.461960+00:00"
+    },
+    "brain_image_all_methods_v3|0694f0648d557840": {
+      "paper_uid": "0694f0648d557840",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "url": "https://arxiv.org/abs/2612.11702",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-13T10:34:24.461960+00:00"
+    },
+    "brain_image_all_methods_v3|61274739d3cb01dd": {
+      "paper_uid": "61274739d3cb01dd",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-13T10:34:24.461960+00:00"
+    },
+    "brain_image_all_methods_v3|74ba6f433319218e": {
+      "paper_uid": "74ba6f433319218e",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "url": "https://arxiv.org/abs/2612.15485",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-13T10:34:24.461960+00:00"
+    },
+    "brain_image_all_methods_v3|7dd847cc1707d5b4": {
+      "paper_uid": "7dd847cc1707d5b4",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+      "url": "https://arxiv.org/abs/2612.12225",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-13T10:34:24.461960+00:00"
+    },
+    "brain_image_all_methods_v3|93f63d460d186e09": {
+      "paper_uid": "93f63d460d186e09",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "url": "https://arxiv.org/abs/2612.05233",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-13T10:34:24.461960+00:00"
     }
   },
   "sent_keys": {
@@ -14400,7 +14466,20 @@
     "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.17335": "brain_image_all_methods_v3|33db110e02ab98df",
     "brain_image_all_methods_v3|title:feed forward long sequence streaming 3d gaussian splatting with token memory retrieval": "brain_image_all_methods_v3|33db110e02ab98df",
     "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.11333": "brain_image_all_methods_v3|d092ad0bc0abc26f",
-    "brain_image_all_methods_v3|title:streamapd self improving offline video llms for online interaction via agentic policy distillation": "brain_image_all_methods_v3|d092ad0bc0abc26f"
+    "brain_image_all_methods_v3|title:streamapd self improving offline video llms for online interaction via agentic policy distillation": "brain_image_all_methods_v3|d092ad0bc0abc26f",
+    "brain_image_all_methods_v3|doi:10.1007/s42058-026-00237-z": "brain_image_all_methods_v3|f076fee1ed3ab5d2",
+    "brain_image_all_methods_v3|url:https://doi.org/10.1007/s42058-026-00237-z": "brain_image_all_methods_v3|f076fee1ed3ab5d2",
+    "brain_image_all_methods_v3|title:structural brain alterations and lateralization patterns as mri biomarkers of parkinson s disease using deep learning based automatic parcellation": "brain_image_all_methods_v3|f076fee1ed3ab5d2",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.11702": "brain_image_all_methods_v3|0694f0648d557840",
+    "brain_image_all_methods_v3|title:worldrender a multi modal and multi fidelity dataset for proxy conditioned world modeling": "brain_image_all_methods_v3|0694f0648d557840",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.15631": "brain_image_all_methods_v3|61274739d3cb01dd",
+    "brain_image_all_methods_v3|title:qwen svg unified vision language audio generation via pure code representation": "brain_image_all_methods_v3|61274739d3cb01dd",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.15485": "brain_image_all_methods_v3|74ba6f433319218e",
+    "brain_image_all_methods_v3|title:diff3r distractor free feed forward 3d reconstruction via cross view feature completion": "brain_image_all_methods_v3|74ba6f433319218e",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.12225": "brain_image_all_methods_v3|7dd847cc1707d5b4",
+    "brain_image_all_methods_v3|title:dreamlite2 efficient on device image generation and editing with hybrid diffusion transformer": "brain_image_all_methods_v3|7dd847cc1707d5b4",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.05233": "brain_image_all_methods_v3|93f63d460d186e09",
+    "brain_image_all_methods_v3|title:compatible multimodal continual learning across model upgrades": "brain_image_all_methods_v3|93f63d460d186e09"
   },
-  "updated_at": "2026-12-12T13:04:59.751915+00:00"
+  "updated_at": "2026-12-13T10:34:24.462122+00:00"
 }
