@@ -10646,6 +10646,61 @@
       "venue": "arXiv (preprint)",
       "source": "Hugging Face Daily Papers",
       "sent_at": "2026-12-13T10:34:24.461960+00:00"
+    },
+    "brain_image_all_methods_v3|24d490ae92c386fd": {
+      "paper_uid": "24d490ae92c386fd",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "url": "https://arxiv.org/abs/2612.05086",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-14T11:18:56.090175+00:00"
+    },
+    "brain_image_all_methods_v3|77741e935dc7200b": {
+      "paper_uid": "77741e935dc7200b",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "url": "https://arxiv.org/abs/2612.11712",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-14T11:18:56.090175+00:00"
+    },
+    "brain_image_all_methods_v3|8310efa34bfe74ae": {
+      "paper_uid": "8310efa34bfe74ae",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "url": "https://arxiv.org/abs/2612.18943",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-14T11:18:56.090175+00:00"
+    },
+    "brain_image_all_methods_v3|b4d5bd8dd808d122": {
+      "paper_uid": "b4d5bd8dd808d122",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+      "url": "https://arxiv.org/abs/2612.13496",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-14T11:18:56.090175+00:00"
+    },
+    "brain_image_all_methods_v3|0be481b1f2de9dfe": {
+      "paper_uid": "0be481b1f2de9dfe",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+      "url": "https://arxiv.org/abs/2612.16368",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv (preprint)",
+      "source": "Hugging Face Daily Papers",
+      "sent_at": "2026-12-14T11:18:56.090175+00:00"
     }
   },
   "sent_keys": {
@@ -14479,7 +14534,17 @@
     "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.12225": "brain_image_all_methods_v3|7dd847cc1707d5b4",
     "brain_image_all_methods_v3|title:dreamlite2 efficient on device image generation and editing with hybrid diffusion transformer": "brain_image_all_methods_v3|7dd847cc1707d5b4",
     "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.05233": "brain_image_all_methods_v3|93f63d460d186e09",
-    "brain_image_all_methods_v3|title:compatible multimodal continual learning across model upgrades": "brain_image_all_methods_v3|93f63d460d186e09"
+    "brain_image_all_methods_v3|title:compatible multimodal continual learning across model upgrades": "brain_image_all_methods_v3|93f63d460d186e09",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.05086": "brain_image_all_methods_v3|24d490ae92c386fd",
+    "brain_image_all_methods_v3|title:seoul world model 2 agentic simulation of a real city from ground to sky": "brain_image_all_methods_v3|24d490ae92c386fd",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.11712": "brain_image_all_methods_v3|77741e935dc7200b",
+    "brain_image_all_methods_v3|title:code any shape feedforward 3d program generation from a single image": "brain_image_all_methods_v3|77741e935dc7200b",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.18943": "brain_image_all_methods_v3|8310efa34bfe74ae",
+    "brain_image_all_methods_v3|title:qwen image 2 1 a general fast and strong open image generation foundation model": "brain_image_all_methods_v3|8310efa34bfe74ae",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.13496": "brain_image_all_methods_v3|b4d5bd8dd808d122",
+    "brain_image_all_methods_v3|title:sample fuse enhancing feed forward 3d gaussian splatting renders with per ray depth distributions": "brain_image_all_methods_v3|b4d5bd8dd808d122",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.16368": "brain_image_all_methods_v3|0be481b1f2de9dfe",
+    "brain_image_all_methods_v3|title:resisight adapting decoders to visual token compression via on policy self distillation": "brain_image_all_methods_v3|0be481b1f2de9dfe"
   },
-  "updated_at": "2026-12-13T10:34:24.462122+00:00"
+  "updated_at": "2026-12-14T11:18:56.090365+00:00"
 }
