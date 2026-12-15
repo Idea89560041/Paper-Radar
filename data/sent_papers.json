@@ -10833,6 +10833,17 @@
       "venue": "NeuroImage",
       "source": "PubMed",
       "sent_at": "2026-12-15T02:34:35.051093+00:00"
+    },
+    "brain_image_all_methods_v3|65525c0f820f6be1": {
+      "paper_uid": "65525c0f820f6be1",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.20265v1",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "sent_at": "2026-12-15T17:21:00.697936+00:00"
     }
   },
   "sent_keys": {
@@ -14724,7 +14735,9 @@
     "brain_image_all_methods_v3|doi:10.1016/j.neuroimage.2026.122387": "brain_image_all_methods_v3|7771a6f7e3e48398",
     "brain_image_all_methods_v3|pmid:43143231": "brain_image_all_methods_v3|7771a6f7e3e48398",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43143231": "brain_image_all_methods_v3|7771a6f7e3e48398",
-    "brain_image_all_methods_v3|title:separation of bold and non bold components in multi echo fmri evaluating new metrics for improved component classification": "brain_image_all_methods_v3|7771a6f7e3e48398"
+    "brain_image_all_methods_v3|title:separation of bold and non bold components in multi echo fmri evaluating new metrics for improved component classification": "brain_image_all_methods_v3|7771a6f7e3e48398",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.20265v1": "brain_image_all_methods_v3|65525c0f820f6be1",
+    "brain_image_all_methods_v3|title:towards generalizable medical vision language models for pathology classification via reinforcement learning": "brain_image_all_methods_v3|65525c0f820f6be1"
   },
-  "updated_at": "2026-12-15T02:34:35.051584+00:00"
+  "updated_at": "2026-12-15T17:21:00.698018+00:00"
 }
