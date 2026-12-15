@@ -1446,6 +1446,7 @@ def select_diverse_papers(papers: List[Paper], cfg: Dict[str, Any]) -> List[Pape
     max_per_topic = int(site_cfg.get("max_per_topic", 7))
     max_per_source = int(site_cfg.get("max_per_source", 18))
     max_per_venue_category = int(site_cfg.get("max_per_venue_category", 14))
+    max_per_journal = int(site_cfg.get("max_per_journal", max_papers))
     cv_cap = max(0, int(site_cfg.get("max_cv_hotspots", 2)))
     cv_cap = min(cv_cap, int(cfg.get("_cv_remaining_today", cv_cap)))
     allowed_categories = {str(category) for category in site_cfg.get("allowed_venue_categories", [])}
@@ -1459,6 +1460,21 @@ def select_diverse_papers(papers: List[Paper], cfg: Dict[str, Any]) -> List[Pape
     topic_counts: Dict[str, int] = {}
     source_counts: Dict[str, int] = {}
     category_counts: Dict[str, int] = {}
+    journal_counts: Dict[str, int] = {}
+
+    def journal_key(paper: Paper) -> str:
+        if not is_selected_journal(paper, cfg):
+            return ""
+        venue = normalize_venue_name(paper.venue)
+        aliases = {
+            "med image anal": "medical image analysis",
+            "ieee trans med imaging": "ieee transactions on medical imaging",
+            "hum brain mapp": "human brain mapping",
+            "radiol artif intell": "radiology artificial intelligence",
+            "ieee j biomed health inform": "ieee journal of biomedical and health informatics",
+            "advanced science weinh": "advanced science",
+        }
+        return aliases.get(venue, venue)
 
     def add(paper: Paper, strict: bool = True, enforce_topic_cap: bool = True) -> bool:
         if len(selected) >= max_papers:
@@ -1469,6 +1485,9 @@ def select_diverse_papers(papers: List[Paper], cfg: Dict[str, Any]) -> List[Pape
         topic = infer_topic(paper)
         source = paper.source or "Unknown"
         category = classify_venue_category(paper, cfg)
+        journal = journal_key(paper)
+        if journal and journal_counts.get(journal, 0) >= max_per_journal:
+            return False
         if category in {"conference", "preprint"}:
             cap_key = "max_conference_papers" if category == "conference" else "max_preprints"
             if category_counts.get(category, 0) >= int(site_cfg.get(cap_key, max_papers)):
@@ -1487,6 +1506,8 @@ def select_diverse_papers(papers: List[Paper], cfg: Dict[str, Any]) -> List[Pape
         topic_counts[topic] = topic_counts.get(topic, 0) + 1
         source_counts[source] = source_counts.get(source, 0) + 1
         category_counts[category] = category_counts.get(category, 0) + 1
+        if journal:
+            journal_counts[journal] = journal_counts.get(journal, 0) + 1
         return True
 
     cv_papers = [paper for paper in papers if paper.cv_hotspot]
@@ -1512,6 +1533,12 @@ def select_diverse_papers(papers: List[Paper], cfg: Dict[str, Any]) -> List[Pape
         if len([item for item in selected if classify_venue_category(item, cfg) == "preprint"]) >= min_preprints:
             break
         add(paper, strict=False, enforce_topic_cap=True)
+
+    if "max_per_journal" in site_cfg:
+        for paper in papers:
+            journal = journal_key(paper)
+            if journal and journal not in journal_counts:
+                add(paper)
 
     for paper in papers:
         if len(selected) >= max_papers:
@@ -2393,6 +2420,9 @@ def main() -> int:
             state = {}
         papers = select_diverse_papers(papers, cfg)
         cfg["_retrieval"]["selected_count"] = len(papers)
+        cfg["_retrieval"]["selected_venue_counts"] = dict(
+            Counter(normalize_venue_name(paper.venue) for paper in papers)
+        )
         write_site(papers, cfg, output_dir)
         if bool(site_cfg.get("use_sent_state", True)) and papers:
             mark_sent(papers, state, namespace)

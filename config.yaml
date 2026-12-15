@@ -19,6 +19,7 @@ site:
   max_per_topic: 12
   max_per_source: 24
   max_per_venue_category: 24
+  max_per_journal: 3
   allowed_venue_categories:
     - flagship_main
     - flagship_subjournal

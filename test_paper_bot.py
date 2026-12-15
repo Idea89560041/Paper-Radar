@@ -5,6 +5,22 @@ import paper_bot as bot
 
 
 class RetrievalTests(unittest.TestCase):
+    def test_journal_cap_keeps_diversity_and_combines_abbreviations(self):
+        cfg = bot.load_config("config.yaml")
+        cfg["site"]["max_papers"] = 6
+        venues = ["NeuroImage"] * 8 + ["Med Image Anal", "Medical Image Analysis"] * 3 + ["Radiology"]
+        papers = [
+            bot.Paper(source="PubMed", title=f"Brain MRI transformer {index}", authors=[],
+                      abstract="", url=f"https://example.org/{index}", published_date="2026-12-14",
+                      query="brain MRI", venue=venue, score=100 - index)
+            for index, venue in enumerate(venues)
+        ]
+        selected = bot.select_diverse_papers(papers, cfg)
+        self.assertEqual(len(selected), 6)
+        self.assertEqual(sum(p.venue == "NeuroImage" for p in selected), 3)
+        self.assertIn("Radiology", [p.venue for p in selected])
+        self.assertEqual(len(bot.select_diverse_papers(papers[8:-1], cfg)), 3)
+
     def test_cv_catalogs_use_current_year_only(self):
         from cv_hotspots import current_conference_catalogs
         self.assertEqual([venue for venue, _ in current_conference_catalogs(2026)], ["CVPR 2026", "ECCV 2026"])
