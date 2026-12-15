@@ -11,7 +11,10 @@ site:
   title: "Brain Image / Neuroimage Paper Radar"
   output_dir: site
   max_papers: 35
-  journals_only: true
+  exact_venue_names: true
+  max_conference_papers: 3
+  max_preprints: 3
+  min_preprints: 1
   use_sent_state: true
   max_per_topic: 12
   max_per_source: 24
@@ -20,6 +23,8 @@ site:
     - flagship_main
     - flagship_subjournal
     - top_imaging_ai
+    - conference
+    - preprint
 
 cv_hotspots:
   enabled: false
@@ -210,7 +215,7 @@ sources:
     email: "dlmu.p.l.zhu@gmail.com"
 
   arxiv:
-    enabled: false
+    enabled: true
     max_queries: 40
     max_results_per_query: 20
     sleep_seconds: 3.1
@@ -235,6 +240,7 @@ sources:
 
   crossref_top_journals:
     enabled: true
+    conference_max_calls: 24
     rows_per_query: 2
     max_calls: 360
     sleep_seconds: 0.3
@@ -507,6 +513,30 @@ venue_categories:
     - "Human Brain Mapping"
     - "Hum Brain Mapp"
     - "Radiol Artif Intell"
+
+  conference:
+    - MICCAI
+    - Medical Image Computing and Computer Assisted Intervention
+    - MIDL
+    - Medical Imaging with Deep Learning
+    - ISBI
+    - IEEE International Symposium on Biomedical Imaging
+    - International Symposium on Biomedical Imaging
+    - IPMI
+    - Information Processing in Medical Imaging
+    - CVPR
+    - IEEE/CVF Conference on Computer Vision and Pattern Recognition
+    - ICCV
+    - IEEE/CVF International Conference on Computer Vision
+    - ECCV
+    - European Conference on Computer Vision
+    - Computer Vision ECCV
+    - NeurIPS
+    - Advances in Neural Information Processing Systems
+    - ICLR
+    - International Conference on Learning Representations
+    - ICML
+    - International Conference on Machine Learning
 
   preprint:
     - "arXiv"

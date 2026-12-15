@@ -657,19 +657,26 @@ def fetch_semantic_scholar(cfg: Dict[str, Any]) -> List[Paper]:
     return papers
 
 
-def fetch_crossref_top_journals(cfg: Dict[str, Any]) -> List[Paper]:
+def fetch_crossref_top_journals(cfg: Dict[str, Any], conferences: bool = False) -> List[Paper]:
     source_cfg = cfg.get("sources", {}).get("crossref_top_journals", {})
     if not source_cfg.get("enabled", True):
         print("[info] Crossref top journals disabled by config.")
         return []
 
     journals = cfg.get("top_journal_families", {}).get("crossref_journals", [])
+    if conferences:
+        journals = ["Medical Image Computing and Computer Assisted Intervention", "Medical Imaging with Deep Learning",
+                    "International Symposium on Biomedical Imaging", "Information Processing in Medical Imaging",
+                    "Conference on Computer Vision and Pattern Recognition", "European Conference on Computer Vision",
+                    "International Conference on Computer Vision", "Advances in Neural Information Processing Systems"]
+        if "conference" not in cfg.get("site", {}).get("allowed_venue_categories", []):
+            return []
     topic_queries = cfg.get("top_journal_families", {}).get("crossref_topic_queries", [])
     if not journals or not topic_queries:
         return []
 
     rows = int(source_cfg.get("rows_per_query", 5))
-    max_calls = int(source_cfg.get("max_calls", 90))
+    max_calls = int(source_cfg.get("conference_max_calls", 0) if conferences else source_cfg.get("max_calls", 90))
     lookback_days = int(cfg.get("lookback_days", 14))
     today = dt.datetime.now(dt.timezone.utc).date()
     from_date = (today - dt.timedelta(days=lookback_days)).isoformat()
@@ -677,6 +684,8 @@ def fetch_crossref_top_journals(cfg: Dict[str, Any]) -> List[Paper]:
     sleep_seconds = float(source_cfg.get("sleep_seconds", 1.0))
     timeout_seconds = int(source_cfg.get("timeout_seconds", 30))
     deadline = source_deadline(source_cfg)
+    if conferences:
+        deadline = min(deadline or float("inf"), time.monotonic() + 45)
 
     mailto = os.getenv("CROSSREF_MAILTO") or os.getenv("NCBI_EMAIL") or resolve_mail_to(cfg)
     headers = {
@@ -710,6 +719,9 @@ def fetch_crossref_top_journals(cfg: Dict[str, Any]) -> List[Paper]:
             }
             if mailto:
                 params["mailto"] = mailto
+            if conferences:
+                params["filter"] = f"from-pub-date:{from_date},until-pub-date:{until_date}"
+                params["select"] += ",type"
 
             try:
                 data = requests_get_json(
@@ -724,6 +736,8 @@ def fetch_crossref_top_journals(cfg: Dict[str, Any]) -> List[Paper]:
                 continue
 
             for item in data.get("message", {}).get("items", []):
+                if conferences and item.get("type") not in {"proceedings-article", "book-chapter"}:
+                    continue
                 title_list = item.get("title") or []
                 title = clean_text(title_list[0] if title_list else "")
                 if not title:
@@ -962,6 +976,7 @@ def dedupe(papers: Iterable[Paper]) -> List[Paper]:
 
 
 VENUE_CATEGORY_LABELS = {
+    "conference": "Research Conferences",
     "cv_hotspot": "CV Hot Ideas for Medical Imaging",
     "flagship_main": "Flagship Main Journals",
     "flagship_subjournal": "Flagship Family Journals",
@@ -972,6 +987,7 @@ VENUE_CATEGORY_LABELS = {
 }
 
 VENUE_CATEGORY_DESCRIPTIONS = {
+    "conference": "Conference papers relevant to the research focus.",
     "cv_hotspot": "Current-year CV conferences and recent arXiv preprints. Medical transfer ideas are hypotheses to test.",
     "flagship_main": "Nature, Science, and Cell main journals.",
     "flagship_subjournal": "Nature, Communications, npj, Science, Cell, and Lancet family journals.",
@@ -1349,10 +1365,17 @@ def classify_venue_category(paper: Paper, cfg: Dict[str, Any]) -> str:
             return "preprint"
     if venue_exact_match(paper.venue, cfg_venue_terms(cfg, "flagship_main")):
         return "flagship_main"
-    if cfg.get("site", {}).get("journals_only", False):
+    site_cfg = cfg.get("site", {})
+    if site_cfg.get("exact_venue_names") or site_cfg.get("journals_only"):
         for category in ("flagship_subjournal", "top_imaging_ai"):
             if venue_exact_match(paper.venue, cfg_venue_terms(cfg, category)):
                 return category
+        venue = normalize_venue_name(paper.venue)
+        venue = re.sub(r"^proceedings of (?:the )?", "", venue)
+        venue = re.sub(r"^20\d\d | 20\d\d$", "", venue)
+        venue = re.sub(r" miccai$", "", venue)
+        if venue_exact_match(venue, cfg_venue_terms(cfg, "conference")):
+            return "conference"
         return "other"
     if venue_prefix_match(paper.venue, cfg_venue_terms(cfg, "flagship_family_prefixes")):
         return "flagship_subjournal"
@@ -1446,6 +1469,10 @@ def select_diverse_papers(papers: List[Paper], cfg: Dict[str, Any]) -> List[Pape
         topic = infer_topic(paper)
         source = paper.source or "Unknown"
         category = classify_venue_category(paper, cfg)
+        if category in {"conference", "preprint"}:
+            cap_key = "max_conference_papers" if category == "conference" else "max_preprints"
+            if category_counts.get(category, 0) >= int(site_cfg.get(cap_key, max_papers)):
+                return False
         if category == "cv_hotspot" and category_counts.get(category, 0) >= cv_cap:
             return False
         if enforce_topic_cap and topic_counts.get(topic, 0) >= max_per_topic:
@@ -1474,6 +1501,11 @@ def select_diverse_papers(papers: List[Paper], cfg: Dict[str, Any]) -> List[Pape
             cv_methods.add(paper.query)
     for paper in cv_papers:
         add(paper, strict=False)
+
+    if site_cfg.get("max_conference_papers", 0) and max_papers >= 3:
+        first_conference = next((paper for paper in papers if classify_venue_category(paper, cfg) == "conference"), None)
+        if first_conference:
+            add(first_conference, strict=False)
 
     preprints = [paper for paper in papers if classify_venue_category(paper, cfg) == "preprint"]
     for paper in preprints:
@@ -1833,7 +1865,7 @@ def make_site_html(papers: List[Paper], cfg: Dict[str, Any]) -> str:
 
     indexed_papers = list(enumerate(papers, 1))
     rows = []
-    section_order = ["flagship_main", "flagship_subjournal", "top_imaging_ai", "preprint", "other", "cv_hotspot"]
+    section_order = ["flagship_main", "flagship_subjournal", "top_imaging_ai", "conference", "preprint", "other", "cv_hotspot"]
     for category in section_order:
         grouped = [(index, paper) for index, paper in indexed_papers if classify_venue_category(paper, cfg) == category]
         if not grouped:
@@ -2259,6 +2291,7 @@ def fetch_score_sort_papers(cfg: Dict[str, Any]) -> List[Paper]:
     for label, fetcher in [
         ("PubMed", fetch_pubmed),
         ("Crossref top journals", fetch_crossref_top_journals),
+        ("Crossref conferences", lambda config: fetch_crossref_top_journals(config, conferences=True)),
         ("arXiv", fetch_arxiv),
         ("Semantic Scholar", fetch_semantic_scholar),
         ("CV conference hot ideas", fetch_cv_hotspots),
@@ -2272,6 +2305,11 @@ def fetch_score_sort_papers(cfg: Dict[str, Any]) -> List[Paper]:
         raise RuntimeError("All sources returned zero records; refusing to publish an empty replacement site.")
     if cfg.get("site", {}).get("journals_only", False):
         papers = [paper for paper in papers if is_selected_journal(paper, cfg)]
+    elif cfg.get("site", {}).get("exact_venue_names", False):
+        allowed_categories = set(cfg["site"].get("allowed_venue_categories", []))
+        if allowed_categories:
+            papers = [paper for paper in papers if classify_venue_category(paper, cfg) in allowed_categories]
+        papers.sort(key=lambda paper: is_selected_journal(paper, cfg), reverse=True)
     papers.sort(key=lambda paper: (paper.cv_hotspot, paper.community_votes), reverse=True)
     papers = [score_paper(paper, cfg) for paper in dedupe(papers)]
     diagnostics["unique_count"] = len(papers)
@@ -2370,7 +2408,11 @@ def main() -> int:
     sent_keys = state_keys_from_records(state, namespace)
     papers = [paper for paper in papers if not already_sent(paper, state, sent_keys, namespace)]
     max_papers = int(cfg.get("email", {}).get("max_papers", 15))
-    papers = papers[:max_papers]
+    if cfg.get("site", {}).get("exact_venue_names", False):
+        cfg["site"]["max_papers"] = max_papers
+        papers = select_diverse_papers(papers, cfg)
+    else:
+        papers = papers[:max_papers]
 
     send_empty = bool(cfg.get("email", {}).get("send_empty_digest", True))
     if not papers and not send_empty:

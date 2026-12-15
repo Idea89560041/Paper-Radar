@@ -16,4 +16,4 @@ https://idea89560041.github.io/Paper-Radar/
 
 For exploratory browsing, the GitHub Actions manual run can temporarily backfill recent years; the scheduled daily run uses a 180-day rolling window with sent-state deduplication.
 
-It searches PubMed, Semantic Scholar, and Crossref. Daily results come from selected flagship journals and related titles, Medical Image Analysis, IEEE TMI, Radiology, NeuroImage, Human Brain Mapping, and other medical imaging journals listed in `config.yaml`. Results are filtered for topic relevance and deduplicated before publication.
+It searches PubMed, Semantic Scholar, Crossref, and arXiv. Daily results focus on the journals listed in `config.yaml`, with up to three relevant conference papers and three preprints per digest. All results pass the same AI and topic filters and are deduplicated before publication.

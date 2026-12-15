@@ -67,9 +67,32 @@ class RetrievalTests(unittest.TestCase):
                       published_date="2026-12-14", query="brain MRI", venue=venue)
             for index, venue in enumerate(venues)
         ]
-        with patch.object(bot, "safe_fetch", side_effect=[[], [], [], papers, []]):
+        cfg["site"]["journals_only"] = True
+        with patch.object(bot, "safe_fetch", side_effect=[[], [], [], [], papers, []]):
             selected = bot.fetch_score_sort_papers(cfg)
         self.assertEqual({paper.venue for paper in selected}, set(venues[:3]))
+
+    def test_related_conferences_and_preprints_are_capped(self):
+        cfg = bot.load_config("config.yaml")
+        venues = ["Medical Image Analysis"] + ["2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition"] * 4 + ["arXiv"] * 4
+        papers = [
+            bot.Paper(source="Semantic Scholar", title=f"Brain MRI segmentation with a transformer {index}",
+                      authors=[], abstract="Brain MRI white matter segmentation.",
+                      url=f"https://example.org/{index}", published_date="2026-12-14",
+                      query="brain MRI", venue=venue)
+            for index, venue in enumerate(venues)
+        ]
+        papers.append(bot.Paper(source="Semantic Scholar", title="Transformer for road traffic prediction",
+                               authors=[], abstract="", url="https://example.org/traffic",
+                               published_date="2026-12-14", query="brain MRI", venue="CVPR"))
+        with patch.object(bot, "safe_fetch", side_effect=[[], [], [], [], papers, []]):
+            qualified = bot.fetch_score_sort_papers(cfg)
+        self.assertEqual(len(qualified), 9)
+        selected = bot.select_diverse_papers(qualified, cfg)
+        categories = [bot.classify_venue_category(paper, cfg) for paper in selected]
+        self.assertEqual(categories.count("conference"), 3)
+        self.assertEqual(categories.count("preprint"), 3)
+        self.assertIn("top_imaging_ai", categories)
 
     def test_recent_visual_self_improvement_preprint_passes_without_mri(self):
         import time
