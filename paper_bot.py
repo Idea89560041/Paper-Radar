@@ -730,7 +730,7 @@ def fetch_crossref_top_journals(cfg: Dict[str, Any]) -> List[Paper]:
                     continue
 
                 containers = item.get("container-title") or []
-                venue = clean_text(containers[0] if containers else journal)
+                venue = clean_text(containers[0] if containers else "")
                 abstract = strip_html(item.get("abstract"))
                 published = (
                     date_parts_to_iso(item.get("published-online"))
@@ -966,7 +966,7 @@ VENUE_CATEGORY_LABELS = {
     "flagship_main": "Flagship Main Journals",
     "flagship_subjournal": "Flagship Family Journals",
     "flagship": "Flagship Family Journals",
-    "top_imaging_ai": "Top Imaging / AI Venues",
+    "top_imaging_ai": "Medical Imaging & Neuroimaging Journals",
     "preprint": "Preprints",
     "other": "Other Journals",
 }
@@ -976,7 +976,7 @@ VENUE_CATEGORY_DESCRIPTIONS = {
     "flagship_main": "Nature, Science, and Cell main journals.",
     "flagship_subjournal": "Nature, Communications, npj, Science, Cell, and Lancet family journals.",
     "flagship": "Nature, Communications, npj, Science, Cell, and Lancet family journals.",
-    "top_imaging_ai": "Medical Image Analysis, IEEE TMI, Radiology, MICCAI, MIDL, ISBI and major AI/CV venues.",
+    "top_imaging_ai": "Medical Image Analysis, IEEE TMI, Radiology, NeuroImage and related journals.",
     "preprint": "arXiv and other preprint servers, useful for earlier idea scouting.",
     "other": "Relevant deep-learning papers from broader indexed journals.",
 }
@@ -1349,6 +1349,11 @@ def classify_venue_category(paper: Paper, cfg: Dict[str, Any]) -> str:
             return "preprint"
     if venue_exact_match(paper.venue, cfg_venue_terms(cfg, "flagship_main")):
         return "flagship_main"
+    if cfg.get("site", {}).get("journals_only", False):
+        for category in ("flagship_subjournal", "top_imaging_ai"):
+            if venue_exact_match(paper.venue, cfg_venue_terms(cfg, category)):
+                return category
+        return "other"
     if venue_prefix_match(paper.venue, cfg_venue_terms(cfg, "flagship_family_prefixes")):
         return "flagship_subjournal"
     subjournal_terms = cfg_venue_terms(cfg, "flagship_subjournal") + cfg_venue_terms(cfg, "flagship")
@@ -1423,6 +1428,8 @@ def select_diverse_papers(papers: List[Paper], cfg: Dict[str, Any]) -> List[Pape
     allowed_categories = {str(category) for category in site_cfg.get("allowed_venue_categories", [])}
     if allowed_categories:
         papers = [paper for paper in papers if classify_venue_category(paper, cfg) in allowed_categories]
+    if site_cfg.get("journals_only", False):
+        papers = [paper for paper in papers if is_selected_journal(paper, cfg)]
 
     selected: List[Paper] = []
     selected_ids: set[str] = set()
@@ -2240,6 +2247,10 @@ def env_truthy(name: str) -> bool:
     return os.getenv(name, "").lower() in ("1", "true", "yes", "y")
 
 
+def is_selected_journal(paper: Paper, cfg: Dict[str, Any]) -> bool:
+    return classify_venue_category(paper, cfg) in {"flagship_main", "flagship_subjournal", "top_imaging_ai"}
+
+
 def fetch_score_sort_papers(cfg: Dict[str, Any]) -> List[Paper]:
     from cv_hotspots import fetch_cv_hotspots
     papers: List[Paper] = []
@@ -2259,6 +2270,8 @@ def fetch_score_sort_papers(cfg: Dict[str, Any]) -> List[Paper]:
     diagnostics["raw_count"] = len(papers)
     if not papers:
         raise RuntimeError("All sources returned zero records; refusing to publish an empty replacement site.")
+    if cfg.get("site", {}).get("journals_only", False):
+        papers = [paper for paper in papers if is_selected_journal(paper, cfg)]
     papers.sort(key=lambda paper: (paper.cv_hotspot, paper.community_votes), reverse=True)
     papers = [score_paper(paper, cfg) for paper in dedupe(papers)]
     diagnostics["unique_count"] = len(papers)

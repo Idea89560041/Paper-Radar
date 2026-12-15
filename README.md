@@ -2,8 +2,6 @@
 
 This repository powers a daily GitHub Pages dashboard for recent brain image, neuroimage, and high-value medical imaging papers.
 
-CV Hot Ideas adds up to five previously unseen papers per Hong Kong calendar day. It draws from current-year CVPR, ICCV, or ECCV proceedings and arXiv preprints from the past 14 days with at least 10 Hugging Face community votes. It prioritizes visual self-improvement, test-time adaptation, continual learning, and world models. Each pick includes a medical-imaging transfer hypothesis.
-
 Brain World Models is a dedicated topic covering AI models for brain-state prediction, brain activity simulation, neural dynamics, and fMRI or other neuroimaging time series.
 
 Diffusion MRI Disease Diagnosis covers AI diagnosis, disease classification, and prognosis using dMRI, DTI, and related diffusion imaging. AD/dementia, amyloid/tau PET, and Parkinson/Lewy-body/FTD are no longer standalone topics or dedicated searches.
@@ -18,6 +16,4 @@ https://idea89560041.github.io/Paper-Radar/
 
 For exploratory browsing, the GitHub Actions manual run can temporarily backfill recent years; the scheduled daily run uses a 180-day rolling window with sent-state deduplication.
 
-It searches PubMed, arXiv preprints, Semantic Scholar, and Crossref metadata from flagship journal families, top medical-imaging journals, and major AI conferences. It scores papers against the research profile in `config.yaml`, filters out papers already shown in previous runs, and publishes a static web page plus `papers.json`.
-
-The page focuses on flagship main journals, flagship-family subjournals, top medical-imaging / AI venues, and selected preprints. Traditional neuroscience papers without AI/imaging methods, BCI/EEG-only papers, broad review papers, and low-priority venues such as iScience, Scientific Reports, or Frontiers journals are filtered out.
+It searches PubMed, Semantic Scholar, and Crossref. Daily results come from selected flagship journals and related titles, Medical Image Analysis, IEEE TMI, Radiology, NeuroImage, Human Brain Mapping, and other medical imaging journals listed in `config.yaml`. Results are filtered for topic relevance and deduplicated before publication.

@@ -12,6 +12,7 @@ class RetrievalTests(unittest.TestCase):
 
     def test_cv_hotspots_are_capped_even_when_other_filters_relax(self):
         cfg = bot.load_config("config.yaml")
+        cfg["site"].update(journals_only=False, allowed_venue_categories=["cv_hotspot"], max_cv_hotspots=5)
         papers = []
         for index in range(6):
             paper = bot.Paper(
@@ -44,6 +45,8 @@ class RetrievalTests(unittest.TestCase):
     def test_cv_daily_limit_uses_existing_sent_state(self):
         from cv_hotspots import fetch_cv_hotspots
         cfg = bot.load_config("config.yaml")
+        cfg["cv_hotspots"]["enabled"] = True
+        cfg["site"]["max_cv_hotspots"] = 5
         now = bot.dt.datetime.now(bot.dt.timezone.utc).isoformat()
         state = {"sent_ids": {str(i): {"source": "CVF Hot Ideas",
                  "state_namespace": bot.state_namespace(cfg), "sent_at": now} for i in range(5)}}
@@ -52,6 +55,21 @@ class RetrievalTests(unittest.TestCase):
             self.assertEqual(fetch_cv_hotspots(cfg), [])
             get.assert_not_called()
         self.assertEqual(cfg["_cv_remaining_today"], 0)
+
+    def test_journal_digest_excludes_conferences_preprints_and_near_match_venues(self):
+        cfg = bot.load_config("config.yaml")
+        venues = ["Medical Image Analysis", "Nature Machine Intelligence", "NeuroImage",
+                  "CVPR", "MICCAI", "arXiv", "Nature and Science of Sleep",
+                  "Workshop on Radiology", "NeuroImage: Reports"]
+        papers = [
+            bot.Paper(source="Semantic Scholar", title=f"Brain MRI transformer paper {index}",
+                      authors=[], abstract="", url=f"https://example.org/{index}",
+                      published_date="2026-12-14", query="brain MRI", venue=venue)
+            for index, venue in enumerate(venues)
+        ]
+        with patch.object(bot, "safe_fetch", side_effect=[[], [], [], papers, []]):
+            selected = bot.fetch_score_sort_papers(cfg)
+        self.assertEqual({paper.venue for paper in selected}, set(venues[:3]))
 
     def test_recent_visual_self_improvement_preprint_passes_without_mri(self):
         import time

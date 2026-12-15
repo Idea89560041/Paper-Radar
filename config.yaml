@@ -11,9 +11,8 @@ site:
   title: "Brain Image / Neuroimage Paper Radar"
   output_dir: site
   max_papers: 35
-  max_cv_hotspots: 5
+  journals_only: true
   use_sent_state: true
-  min_preprints: 2
   max_per_topic: 12
   max_per_source: 24
   max_per_venue_category: 24
@@ -21,11 +20,9 @@ site:
     - flagship_main
     - flagship_subjournal
     - top_imaging_ai
-    - preprint
-    - cv_hotspot
 
 cv_hotspots:
-  enabled: true
+  enabled: false
   max_runtime_seconds: 160
   max_candidates: 24
   min_citations: 100
@@ -213,7 +210,7 @@ sources:
     email: "dlmu.p.l.zhu@gmail.com"
 
   arxiv:
-    enabled: true
+    enabled: false
     max_queries: 40
     max_results_per_query: 20
     sleep_seconds: 3.1
@@ -324,6 +321,8 @@ top_journal_families:
     - "IEEE Transactions on Medical Imaging"
     - "Radiology"
     - "Radiology: Artificial Intelligence"
+    - "NeuroImage"
+    - "Human Brain Mapping"
 
   pubmed_topic_block: '((brain[Title/Abstract] OR neuroimaging[Title/Abstract] OR neuroimage[Title/Abstract] OR "brain imaging"[Title/Abstract] OR "brain image"[Title/Abstract] OR "brain MRI"[Title/Abstract] OR fMRI[Title/Abstract] OR "brain PET"[Title/Abstract] OR connectome[Title/Abstract] OR hippocampus[Title/Abstract] OR cortex[Title/Abstract] OR Alzheimer*[Title/Abstract] OR dementia[Title/Abstract] OR MCI[Title/Abstract] OR glioma[Title/Abstract] OR "brain tumor"[Title/Abstract] OR stroke[Title/Abstract] OR epilepsy[Title/Abstract] OR "whole-body PET"[Title/Abstract] OR "whole body PET"[Title/Abstract] OR "total-body PET"[Title/Abstract] OR "total body PET"[Title/Abstract] OR "multi-organ"[Title/Abstract] OR "multi organ"[Title/Abstract] OR "brain-body"[Title/Abstract] OR "brain body"[Title/Abstract] OR "brain-organ"[Title/Abstract] OR "brain organ"[Title/Abstract] OR "brain-heart"[Title/Abstract] OR "brain heart"[Title/Abstract] OR "brain-heart-gut"[Title/Abstract] OR "brain heart gut"[Title/Abstract]) AND (MRI[Title/Abstract] OR fMRI[Title/Abstract] OR PET[Title/Abstract] OR CT[Title/Abstract] OR "computed tomography"[Title/Abstract] OR DWI[Title/Abstract] OR "diffusion MRI"[Title/Abstract] OR "diffusion-weighted"[Title/Abstract] OR "Aβ PET"[Title/Abstract] OR "Aβ-PET"[Title/Abstract] OR "amyloid beta PET"[Title/Abstract] OR "amyloid-beta PET"[Title/Abstract] OR "Abeta PET"[Title/Abstract] OR "tau PET"[Title/Abstract] OR "FDG PET"[Title/Abstract] OR PET/MRI[Title/Abstract] OR PET-MRI[Title/Abstract] OR "dynamic PET"[Title/Abstract] OR "parametric PET"[Title/Abstract] OR "long axial field-of-view PET"[Title/Abstract] OR "long axial field of view PET"[Title/Abstract] OR "LAFOV PET"[Title/Abstract]) AND ("deep learning"[Title/Abstract] OR "machine learning"[Title/Abstract] OR "artificial intelligence"[Title/Abstract] OR "neural network"[Title/Abstract] OR transformer[Title/Abstract] OR "foundation model"[Title/Abstract] OR "large multimodal model"[Title/Abstract] OR "vision-language model"[Title/Abstract] OR "vision language model"[Title/Abstract] OR radiomics[Title/Abstract] OR segmentation[Title/Abstract] OR registration[Title/Abstract] OR reconstruction[Title/Abstract] OR denoising[Title/Abstract] OR enhancement[Title/Abstract] OR "super-resolution"[Title/Abstract] OR "super resolution"[Title/Abstract] OR harmonization[Title/Abstract] OR synthesis[Title/Abstract] OR "image synthesis"[Title/Abstract] OR "image translation"[Title/Abstract] OR "image generation"[Title/Abstract] OR "diffusion model"[Title/Abstract] OR "generative model"[Title/Abstract] OR "world model"[Title/Abstract] OR "world models"[Title/Abstract] OR "world-model"[Title/Abstract] OR "latent world model"[Title/Abstract] OR "neural world model"[Title/Abstract] OR "predictive world model"[Title/Abstract] OR agentic[Title/Abstract] OR "AI agent"[Title/Abstract] OR "autonomous agent"[Title/Abstract] OR "image analysis"[Title/Abstract] OR longitudinal[Title/Abstract] OR trajectory[Title/Abstract] OR trajectories[Title/Abstract] OR "dynamic PET"[Title/Abstract] OR "kinetic modeling"[Title/Abstract] OR "parametric imaging"[Title/Abstract] OR quantification[Title/Abstract] OR "organ interaction"[Title/Abstract] OR "organ crosstalk"[Title/Abstract] OR "metabolic network"[Title/Abstract] OR "brain-centered"[Title/Abstract] OR "brain centered"[Title/Abstract] OR "brain-organ interaction"[Title/Abstract] OR "brain organ interaction"[Title/Abstract] OR "brain-body axis"[Title/Abstract] OR "brain body axis"[Title/Abstract] OR "brain-body immune axis"[Title/Abstract] OR "brain body immune axis"[Title/Abstract]))'
 
@@ -367,13 +366,8 @@ top_journal_families:
     - "IEEE Transactions on Medical Imaging"
     - "Radiology"
     - "Radiology: Artificial Intelligence"
-    - "MICCAI"
-    - "MIDL"
-    - "ISBI"
-    - "NeurIPS"
-    - "ICLR"
-    - "ICML"
-    - "CVPR"
+    - "NeuroImage"
+    - "Human Brain Mapping"
 
   crossref_topic_queries:
     - 'diffusion MRI brain disease diagnosis machine learning'
@@ -509,25 +503,10 @@ venue_categories:
     - "Radiology Advances"
     - "IEEE Journal of Biomedical and Health Informatics"
     - "IEEE J Biomed Health Inform"
-    - "IEEE Transactions on Neural Networks and Learning Systems"
-    - "IEEE Trans Neural Netw Learn Syst"
-    - "Pattern Recognition"
-    - "IEEE Transactions on Pattern Analysis and Machine Intelligence"
-    - "IEEE Trans Pattern Anal Mach Intell"
-    - "Information Processing in Medical Imaging"
-    - "IPMI"
-    - "MICCAI"
-    - "Medical Image Computing and Computer Assisted Intervention"
-    - "MIDL"
-    - "Medical Imaging with Deep Learning"
-    - "ISBI"
-    - "International Symposium on Biomedical Imaging"
-    - "NeurIPS"
-    - "ICLR"
-    - "ICML"
-    - "CVPR"
-    - "ICCV"
-    - "ECCV"
+    - "NeuroImage"
+    - "Human Brain Mapping"
+    - "Hum Brain Mapp"
+    - "Radiol Artif Intell"
 
   preprint:
     - "arXiv"
