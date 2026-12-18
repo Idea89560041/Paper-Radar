@@ -10844,6 +10844,28 @@
       "venue": "arXiv",
       "source": "arXiv",
       "sent_at": "2026-12-15T17:21:00.697936+00:00"
+    },
+    "brain_image_all_methods_v3|36d7e39101b93990": {
+      "paper_uid": "36d7e39101b93990",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "MM-PET-AI: Unified Whole-Body Lesion Segmentation across FDG, DOTATATE, and PSMA PET/CT.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200855/",
+      "doi": "",
+      "pmid": "43200855",
+      "venue": "ArXiv",
+      "source": "PubMed",
+      "sent_at": "2026-12-18T03:02:33.805440+00:00"
+    },
+    "brain_image_all_methods_v3|73b00743bc76d5cb": {
+      "paper_uid": "73b00743bc76d5cb",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "PseudoQSM: Anatomically informed surrogate targets enable quantitative susceptibility reconstruction without paired or multi-orientation susceptibility references.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198805/",
+      "doi": "10.1016/j.neuroimage.2026.122403",
+      "pmid": "43198805",
+      "venue": "NeuroImage",
+      "source": "PubMed",
+      "sent_at": "2026-12-18T03:02:33.805440+00:00"
     }
   },
   "sent_keys": {
@@ -14737,7 +14759,14 @@
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43143231": "brain_image_all_methods_v3|7771a6f7e3e48398",
     "brain_image_all_methods_v3|title:separation of bold and non bold components in multi echo fmri evaluating new metrics for improved component classification": "brain_image_all_methods_v3|7771a6f7e3e48398",
     "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.20265v1": "brain_image_all_methods_v3|65525c0f820f6be1",
-    "brain_image_all_methods_v3|title:towards generalizable medical vision language models for pathology classification via reinforcement learning": "brain_image_all_methods_v3|65525c0f820f6be1"
+    "brain_image_all_methods_v3|title:towards generalizable medical vision language models for pathology classification via reinforcement learning": "brain_image_all_methods_v3|65525c0f820f6be1",
+    "brain_image_all_methods_v3|pmid:43200855": "brain_image_all_methods_v3|36d7e39101b93990",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43200855": "brain_image_all_methods_v3|36d7e39101b93990",
+    "brain_image_all_methods_v3|title:mm pet ai unified whole body lesion segmentation across fdg dotatate and psma pet ct": "brain_image_all_methods_v3|36d7e39101b93990",
+    "brain_image_all_methods_v3|doi:10.1016/j.neuroimage.2026.122403": "brain_image_all_methods_v3|73b00743bc76d5cb",
+    "brain_image_all_methods_v3|pmid:43198805": "brain_image_all_methods_v3|73b00743bc76d5cb",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43198805": "brain_image_all_methods_v3|73b00743bc76d5cb",
+    "brain_image_all_methods_v3|title:pseudoqsm anatomically informed surrogate targets enable quantitative susceptibility reconstruction without paired or multi orientation susceptibility references": "brain_image_all_methods_v3|73b00743bc76d5cb"
   },
-  "updated_at": "2026-12-15T17:21:00.698018+00:00"
+  "updated_at": "2026-12-18T03:02:33.805540+00:00"
 }
