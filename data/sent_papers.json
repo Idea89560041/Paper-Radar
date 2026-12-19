@@ -10866,6 +10866,28 @@
       "venue": "NeuroImage",
       "source": "PubMed",
       "sent_at": "2026-12-18T03:02:33.805440+00:00"
+    },
+    "brain_image_all_methods_v3|f11c96ed0f27f064": {
+      "paper_uid": "f11c96ed0f27f064",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Multimodal MRI-to-PET image translation recovers disease-specific hypometabolism in epilepsy and mild cognitive impairment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206515/",
+      "doi": "10.1038/s43856-026-01858-2",
+      "pmid": "43206515",
+      "venue": "Communications medicine",
+      "source": "PubMed",
+      "sent_at": "2026-12-19T02:58:34.706133+00:00"
+    },
+    "brain_image_all_methods_v3|c017e4d11524c78a": {
+      "paper_uid": "c017e4d11524c78a",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "DystoniaDBSNet as a novel deep learning biomarker of predictive deep brain stimulation outcome in dystonia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206457/",
+      "doi": "10.1038/s41746-026-03235-8",
+      "pmid": "43206457",
+      "venue": "NPJ digital medicine",
+      "source": "PubMed",
+      "sent_at": "2026-12-19T02:58:34.706133+00:00"
     }
   },
   "sent_keys": {
@@ -14766,7 +14788,15 @@
     "brain_image_all_methods_v3|doi:10.1016/j.neuroimage.2026.122403": "brain_image_all_methods_v3|73b00743bc76d5cb",
     "brain_image_all_methods_v3|pmid:43198805": "brain_image_all_methods_v3|73b00743bc76d5cb",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43198805": "brain_image_all_methods_v3|73b00743bc76d5cb",
-    "brain_image_all_methods_v3|title:pseudoqsm anatomically informed surrogate targets enable quantitative susceptibility reconstruction without paired or multi orientation susceptibility references": "brain_image_all_methods_v3|73b00743bc76d5cb"
+    "brain_image_all_methods_v3|title:pseudoqsm anatomically informed surrogate targets enable quantitative susceptibility reconstruction without paired or multi orientation susceptibility references": "brain_image_all_methods_v3|73b00743bc76d5cb",
+    "brain_image_all_methods_v3|doi:10.1038/s43856-026-01858-2": "brain_image_all_methods_v3|f11c96ed0f27f064",
+    "brain_image_all_methods_v3|pmid:43206515": "brain_image_all_methods_v3|f11c96ed0f27f064",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43206515": "brain_image_all_methods_v3|f11c96ed0f27f064",
+    "brain_image_all_methods_v3|title:multimodal mri to pet image translation recovers disease specific hypometabolism in epilepsy and mild cognitive impairment": "brain_image_all_methods_v3|f11c96ed0f27f064",
+    "brain_image_all_methods_v3|doi:10.1038/s41746-026-03235-8": "brain_image_all_methods_v3|c017e4d11524c78a",
+    "brain_image_all_methods_v3|pmid:43206457": "brain_image_all_methods_v3|c017e4d11524c78a",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43206457": "brain_image_all_methods_v3|c017e4d11524c78a",
+    "brain_image_all_methods_v3|title:dystoniadbsnet as a novel deep learning biomarker of predictive deep brain stimulation outcome in dystonia": "brain_image_all_methods_v3|c017e4d11524c78a"
   },
-  "updated_at": "2026-12-18T03:02:33.805540+00:00"
+  "updated_at": "2026-12-19T02:58:34.706250+00:00"
 }
