@@ -10888,6 +10888,39 @@
       "venue": "NPJ digital medicine",
       "source": "PubMed",
       "sent_at": "2026-12-19T02:58:34.706133+00:00"
+    },
+    "brain_image_all_methods_v3|e791a514ffc1bdc6": {
+      "paper_uid": "e791a514ffc1bdc6",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Aberrant claustrum connectivity in preterm-born neonates and adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211706/",
+      "doi": "10.1016/j.neuroimage.2026.122406",
+      "pmid": "43211706",
+      "venue": "NeuroImage",
+      "source": "PubMed",
+      "sent_at": "2026-12-20T02:40:35.629658+00:00"
+    },
+    "brain_image_all_methods_v3|2da3ac4fd1a528d1": {
+      "paper_uid": "2da3ac4fd1a528d1",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification",
+      "url": "https://doi.org/10.1038/s41746-026-03521-5",
+      "doi": "10.1038/s41746-026-03521-5",
+      "pmid": "",
+      "venue": "npj Digital Medicine",
+      "source": "Crossref Top Journals",
+      "sent_at": "2026-12-20T02:40:35.629658+00:00"
+    },
+    "brain_image_all_methods_v3|34590e186027d182": {
+      "paper_uid": "34590e186027d182",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Biobank-scale benchmarking of automated white matter hyperintensity segmentation methods.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211705/",
+      "doi": "10.1016/j.neuroimage.2026.122404",
+      "pmid": "43211705",
+      "venue": "NeuroImage",
+      "source": "PubMed",
+      "sent_at": "2026-12-20T02:40:35.629658+00:00"
     }
   },
   "sent_keys": {
@@ -14796,7 +14829,18 @@
     "brain_image_all_methods_v3|doi:10.1038/s41746-026-03235-8": "brain_image_all_methods_v3|c017e4d11524c78a",
     "brain_image_all_methods_v3|pmid:43206457": "brain_image_all_methods_v3|c017e4d11524c78a",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43206457": "brain_image_all_methods_v3|c017e4d11524c78a",
-    "brain_image_all_methods_v3|title:dystoniadbsnet as a novel deep learning biomarker of predictive deep brain stimulation outcome in dystonia": "brain_image_all_methods_v3|c017e4d11524c78a"
+    "brain_image_all_methods_v3|title:dystoniadbsnet as a novel deep learning biomarker of predictive deep brain stimulation outcome in dystonia": "brain_image_all_methods_v3|c017e4d11524c78a",
+    "brain_image_all_methods_v3|doi:10.1016/j.neuroimage.2026.122406": "brain_image_all_methods_v3|e791a514ffc1bdc6",
+    "brain_image_all_methods_v3|pmid:43211706": "brain_image_all_methods_v3|e791a514ffc1bdc6",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43211706": "brain_image_all_methods_v3|e791a514ffc1bdc6",
+    "brain_image_all_methods_v3|title:aberrant claustrum connectivity in preterm born neonates and adults": "brain_image_all_methods_v3|e791a514ffc1bdc6",
+    "brain_image_all_methods_v3|doi:10.1038/s41746-026-03521-5": "brain_image_all_methods_v3|2da3ac4fd1a528d1",
+    "brain_image_all_methods_v3|url:https://doi.org/10.1038/s41746-026-03521-5": "brain_image_all_methods_v3|2da3ac4fd1a528d1",
+    "brain_image_all_methods_v3|title:brief brain inspired network connection search with extensive temporal feature fusion enhances disease classification": "brain_image_all_methods_v3|2da3ac4fd1a528d1",
+    "brain_image_all_methods_v3|doi:10.1016/j.neuroimage.2026.122404": "brain_image_all_methods_v3|34590e186027d182",
+    "brain_image_all_methods_v3|pmid:43211705": "brain_image_all_methods_v3|34590e186027d182",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43211705": "brain_image_all_methods_v3|34590e186027d182",
+    "brain_image_all_methods_v3|title:biobank scale benchmarking of automated white matter hyperintensity segmentation methods": "brain_image_all_methods_v3|34590e186027d182"
   },
-  "updated_at": "2026-12-19T02:58:34.706250+00:00"
+  "updated_at": "2026-12-20T02:40:35.629855+00:00"
 }
