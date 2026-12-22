@@ -10921,6 +10921,17 @@
       "venue": "NeuroImage",
       "source": "PubMed",
       "sent_at": "2026-12-20T02:40:35.629658+00:00"
+    },
+    "brain_image_all_methods_v3|67a4bbd09964ab14": {
+      "paper_uid": "67a4bbd09964ab14",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "SlicerDSpace: A Diffusion MRI Framework for Brain Microstructure and Connectivity Analyses with T1w-Free Anatomical Priors in Diffusion Space",
+      "url": "https://arxiv.org/abs/2612.32230v1",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "sent_at": "2026-12-22T04:40:35.212821+00:00"
     }
   },
   "sent_keys": {
@@ -14840,7 +14851,9 @@
     "brain_image_all_methods_v3|doi:10.1016/j.neuroimage.2026.122404": "brain_image_all_methods_v3|34590e186027d182",
     "brain_image_all_methods_v3|pmid:43211705": "brain_image_all_methods_v3|34590e186027d182",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43211705": "brain_image_all_methods_v3|34590e186027d182",
-    "brain_image_all_methods_v3|title:biobank scale benchmarking of automated white matter hyperintensity segmentation methods": "brain_image_all_methods_v3|34590e186027d182"
+    "brain_image_all_methods_v3|title:biobank scale benchmarking of automated white matter hyperintensity segmentation methods": "brain_image_all_methods_v3|34590e186027d182",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.32230v1": "brain_image_all_methods_v3|67a4bbd09964ab14",
+    "brain_image_all_methods_v3|title:slicerdspace a diffusion mri framework for brain microstructure and connectivity analyses with t1w free anatomical priors in diffusion space": "brain_image_all_methods_v3|67a4bbd09964ab14"
   },
-  "updated_at": "2026-12-20T02:40:35.629855+00:00"
+  "updated_at": "2026-12-22T04:40:35.212928+00:00"
 }
