@@ -10932,6 +10932,28 @@
       "venue": "arXiv",
       "source": "arXiv",
       "sent_at": "2026-12-22T04:40:35.212821+00:00"
+    },
+    "brain_image_all_methods_v3|69de95634578363a": {
+      "paper_uid": "69de95634578363a",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Anatomically Guided Latent Diffusion for Brain MRI Progression Modeling.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227411/",
+      "doi": "10.1109/tmi.2026.3766843",
+      "pmid": "43227411",
+      "venue": "IEEE transactions on medical imaging",
+      "source": "PubMed",
+      "sent_at": "2026-12-23T03:55:20.065532+00:00"
+    },
+    "brain_image_all_methods_v3|636bd700f742509a": {
+      "paper_uid": "636bd700f742509a",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "MM-SAM: A Generalizable Medical Vision Framework for Cross-scenario Multi-lesion Segmentation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227416/",
+      "doi": "10.1109/jbhi.2026.3766743",
+      "pmid": "43227416",
+      "venue": "IEEE journal of biomedical and health informatics",
+      "source": "PubMed",
+      "sent_at": "2026-12-23T03:55:20.065532+00:00"
     }
   },
   "sent_keys": {
@@ -14853,7 +14875,15 @@
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43211705": "brain_image_all_methods_v3|34590e186027d182",
     "brain_image_all_methods_v3|title:biobank scale benchmarking of automated white matter hyperintensity segmentation methods": "brain_image_all_methods_v3|34590e186027d182",
     "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.32230v1": "brain_image_all_methods_v3|67a4bbd09964ab14",
-    "brain_image_all_methods_v3|title:slicerdspace a diffusion mri framework for brain microstructure and connectivity analyses with t1w free anatomical priors in diffusion space": "brain_image_all_methods_v3|67a4bbd09964ab14"
+    "brain_image_all_methods_v3|title:slicerdspace a diffusion mri framework for brain microstructure and connectivity analyses with t1w free anatomical priors in diffusion space": "brain_image_all_methods_v3|67a4bbd09964ab14",
+    "brain_image_all_methods_v3|doi:10.1109/tmi.2026.3766843": "brain_image_all_methods_v3|69de95634578363a",
+    "brain_image_all_methods_v3|pmid:43227411": "brain_image_all_methods_v3|69de95634578363a",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43227411": "brain_image_all_methods_v3|69de95634578363a",
+    "brain_image_all_methods_v3|title:anatomically guided latent diffusion for brain mri progression modeling": "brain_image_all_methods_v3|69de95634578363a",
+    "brain_image_all_methods_v3|doi:10.1109/jbhi.2026.3766743": "brain_image_all_methods_v3|636bd700f742509a",
+    "brain_image_all_methods_v3|pmid:43227416": "brain_image_all_methods_v3|636bd700f742509a",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43227416": "brain_image_all_methods_v3|636bd700f742509a",
+    "brain_image_all_methods_v3|title:mm sam a generalizable medical vision framework for cross scenario multi lesion segmentation": "brain_image_all_methods_v3|636bd700f742509a"
   },
-  "updated_at": "2026-12-22T04:40:35.212928+00:00"
+  "updated_at": "2026-12-23T03:55:20.065654+00:00"
 }
