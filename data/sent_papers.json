@@ -10954,6 +10954,17 @@
       "venue": "IEEE journal of biomedical and health informatics",
       "source": "PubMed",
       "sent_at": "2026-12-23T03:55:20.065532+00:00"
+    },
+    "brain_image_all_methods_v3|f304b841ffd6e1af": {
+      "paper_uid": "f304b841ffd6e1af",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Timing matters: MRI-based brain age estimation using deep learning reveals developmental delay in prematurity and postnatally emerging delay in congenital heart disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234078/",
+      "doi": "10.1016/j.neuroimage.2026.122416",
+      "pmid": "43234078",
+      "venue": "NeuroImage",
+      "source": "PubMed",
+      "sent_at": "2026-12-25T03:43:01.788796+00:00"
     }
   },
   "sent_keys": {
@@ -14883,7 +14894,11 @@
     "brain_image_all_methods_v3|doi:10.1109/jbhi.2026.3766743": "brain_image_all_methods_v3|636bd700f742509a",
     "brain_image_all_methods_v3|pmid:43227416": "brain_image_all_methods_v3|636bd700f742509a",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43227416": "brain_image_all_methods_v3|636bd700f742509a",
-    "brain_image_all_methods_v3|title:mm sam a generalizable medical vision framework for cross scenario multi lesion segmentation": "brain_image_all_methods_v3|636bd700f742509a"
+    "brain_image_all_methods_v3|title:mm sam a generalizable medical vision framework for cross scenario multi lesion segmentation": "brain_image_all_methods_v3|636bd700f742509a",
+    "brain_image_all_methods_v3|doi:10.1016/j.neuroimage.2026.122416": "brain_image_all_methods_v3|f304b841ffd6e1af",
+    "brain_image_all_methods_v3|pmid:43234078": "brain_image_all_methods_v3|f304b841ffd6e1af",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43234078": "brain_image_all_methods_v3|f304b841ffd6e1af",
+    "brain_image_all_methods_v3|title:timing matters mri based brain age estimation using deep learning reveals developmental delay in prematurity and postnatally emerging delay in congenital heart disease": "brain_image_all_methods_v3|f304b841ffd6e1af"
   },
-  "updated_at": "2026-12-23T03:55:20.065654+00:00"
+  "updated_at": "2026-12-25T03:43:01.788908+00:00"
 }
