@@ -10965,6 +10965,39 @@
       "venue": "NeuroImage",
       "source": "PubMed",
       "sent_at": "2026-12-25T03:43:01.788796+00:00"
+    },
+    "brain_image_all_methods_v3|73ee370427485d19": {
+      "paper_uid": "73ee370427485d19",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Global Modulation and Locally Adaptive Fusion for Pediatric Short-Duration PET Image Restoration Toward Sedation-Free Imaging.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253493/",
+      "doi": "10.1109/jbhi.2026.3768828",
+      "pmid": "43253493",
+      "venue": "IEEE journal of biomedical and health informatics",
+      "source": "PubMed",
+      "sent_at": "2026-12-30T04:02:15.336198+00:00"
+    },
+    "brain_image_all_methods_v3|75b3bffc1811f45e": {
+      "paper_uid": "75b3bffc1811f45e",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "A foundation model of visual brain activity across modalities and species",
+      "url": "https://arxiv.org/abs/2612.24909v2",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "sent_at": "2026-12-30T04:02:15.336198+00:00"
+    },
+    "brain_image_all_methods_v3|4440187dc9017fff": {
+      "paper_uid": "4440187dc9017fff",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders",
+      "url": "https://arxiv.org/abs/2612.45065v1",
+      "doi": "",
+      "pmid": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "sent_at": "2026-12-30T04:02:15.336198+00:00"
     }
   },
   "sent_keys": {
@@ -14898,7 +14931,15 @@
     "brain_image_all_methods_v3|doi:10.1016/j.neuroimage.2026.122416": "brain_image_all_methods_v3|f304b841ffd6e1af",
     "brain_image_all_methods_v3|pmid:43234078": "brain_image_all_methods_v3|f304b841ffd6e1af",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43234078": "brain_image_all_methods_v3|f304b841ffd6e1af",
-    "brain_image_all_methods_v3|title:timing matters mri based brain age estimation using deep learning reveals developmental delay in prematurity and postnatally emerging delay in congenital heart disease": "brain_image_all_methods_v3|f304b841ffd6e1af"
+    "brain_image_all_methods_v3|title:timing matters mri based brain age estimation using deep learning reveals developmental delay in prematurity and postnatally emerging delay in congenital heart disease": "brain_image_all_methods_v3|f304b841ffd6e1af",
+    "brain_image_all_methods_v3|doi:10.1109/jbhi.2026.3768828": "brain_image_all_methods_v3|73ee370427485d19",
+    "brain_image_all_methods_v3|pmid:43253493": "brain_image_all_methods_v3|73ee370427485d19",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43253493": "brain_image_all_methods_v3|73ee370427485d19",
+    "brain_image_all_methods_v3|title:global modulation and locally adaptive fusion for pediatric short duration pet image restoration toward sedation free imaging": "brain_image_all_methods_v3|73ee370427485d19",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.24909v2": "brain_image_all_methods_v3|75b3bffc1811f45e",
+    "brain_image_all_methods_v3|title:a foundation model of visual brain activity across modalities and species": "brain_image_all_methods_v3|75b3bffc1811f45e",
+    "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.45065v1": "brain_image_all_methods_v3|4440187dc9017fff",
+    "brain_image_all_methods_v3|title:platonic retrieval decoding speech and video from fmri through the shared similarity structure of pretrained encoders": "brain_image_all_methods_v3|4440187dc9017fff"
   },
-  "updated_at": "2026-12-25T03:43:01.788908+00:00"
+  "updated_at": "2026-12-30T04:02:15.336417+00:00"
 }
