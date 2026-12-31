@@ -10998,6 +10998,17 @@
       "venue": "arXiv",
       "source": "arXiv",
       "sent_at": "2026-12-30T04:02:15.336198+00:00"
+    },
+    "brain_image_all_methods_v3|2578d427c0c46900": {
+      "paper_uid": "2578d427c0c46900",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255324/",
+      "doi": "",
+      "pmid": "43255324",
+      "venue": "ArXiv",
+      "source": "PubMed",
+      "sent_at": "2026-12-31T04:08:46.258192+00:00"
     }
   },
   "sent_keys": {
@@ -14939,7 +14950,10 @@
     "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.24909v2": "brain_image_all_methods_v3|75b3bffc1811f45e",
     "brain_image_all_methods_v3|title:a foundation model of visual brain activity across modalities and species": "brain_image_all_methods_v3|75b3bffc1811f45e",
     "brain_image_all_methods_v3|url:https://arxiv.org/abs/2612.45065v1": "brain_image_all_methods_v3|4440187dc9017fff",
-    "brain_image_all_methods_v3|title:platonic retrieval decoding speech and video from fmri through the shared similarity structure of pretrained encoders": "brain_image_all_methods_v3|4440187dc9017fff"
+    "brain_image_all_methods_v3|title:platonic retrieval decoding speech and video from fmri through the shared similarity structure of pretrained encoders": "brain_image_all_methods_v3|4440187dc9017fff",
+    "brain_image_all_methods_v3|pmid:43255324": "brain_image_all_methods_v3|2578d427c0c46900",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43255324": "brain_image_all_methods_v3|2578d427c0c46900",
+    "brain_image_all_methods_v3|title:pvdit a plasma guided vertex level diffusion transformer for longitudinal tau pet synthesis": "brain_image_all_methods_v3|2578d427c0c46900"
   },
-  "updated_at": "2026-12-30T04:02:15.336417+00:00"
+  "updated_at": "2026-12-31T04:08:46.258265+00:00"
 }
