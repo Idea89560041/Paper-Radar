@@ -11009,6 +11009,50 @@
       "venue": "ArXiv",
       "source": "PubMed",
       "sent_at": "2026-12-31T04:08:46.258192+00:00"
+    },
+    "brain_image_all_methods_v3|f0261f668ec06b9e": {
+      "paper_uid": "f0261f668ec06b9e",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "A Multimodal MRI Foundation Model Unifies Lifespan Brain Charts and Maps Clinical Deviations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259717/",
+      "doi": "10.64898/2026.12.02.26369278",
+      "pmid": "43259717",
+      "venue": "medRxiv : the preprint server for health sciences",
+      "source": "PubMed",
+      "sent_at": "2027-01-01T04:23:21.883971+00:00"
+    },
+    "brain_image_all_methods_v3|3cdc00e1bb47ddb9": {
+      "paper_uid": "3cdc00e1bb47ddb9",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Brain age in children and adolescents: Test-retest reliability across algorithms and MRI acquisition protocols.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259750/",
+      "doi": "10.64898/2026.12.02.26369423",
+      "pmid": "43259750",
+      "venue": "medRxiv : the preprint server for health sciences",
+      "source": "PubMed",
+      "sent_at": "2027-01-01T04:23:21.883971+00:00"
+    },
+    "brain_image_all_methods_v3|3e9b031836196fa5": {
+      "paper_uid": "3e9b031836196fa5",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "High-fidelity 3D multi-slab diffusion MRI using Slab-shifting for Harmonized 3D Acquisition and Reconstruction with Profile Encoding Networks (SHARPEN).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258192/",
+      "doi": "10.1016/j.media.2026.104447",
+      "pmid": "43258192",
+      "venue": "Medical image analysis",
+      "source": "PubMed",
+      "sent_at": "2027-01-01T04:23:21.883971+00:00"
+    },
+    "brain_image_all_methods_v3|cc072089757a0d6c": {
+      "paper_uid": "cc072089757a0d6c",
+      "state_namespace": "brain_image_all_methods_v3",
+      "title": "Assisting the Radiologist: Lateralizing MRI Negative Temporal Lobe Epilepsy Using Deep Learning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259767/",
+      "doi": "10.64898/2026.11.28.26368855",
+      "pmid": "43259767",
+      "venue": "medRxiv : the preprint server for health sciences",
+      "source": "PubMed",
+      "sent_at": "2027-01-01T04:23:21.883971+00:00"
     }
   },
   "sent_keys": {
@@ -14953,7 +14997,23 @@
     "brain_image_all_methods_v3|title:platonic retrieval decoding speech and video from fmri through the shared similarity structure of pretrained encoders": "brain_image_all_methods_v3|4440187dc9017fff",
     "brain_image_all_methods_v3|pmid:43255324": "brain_image_all_methods_v3|2578d427c0c46900",
     "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43255324": "brain_image_all_methods_v3|2578d427c0c46900",
-    "brain_image_all_methods_v3|title:pvdit a plasma guided vertex level diffusion transformer for longitudinal tau pet synthesis": "brain_image_all_methods_v3|2578d427c0c46900"
+    "brain_image_all_methods_v3|title:pvdit a plasma guided vertex level diffusion transformer for longitudinal tau pet synthesis": "brain_image_all_methods_v3|2578d427c0c46900",
+    "brain_image_all_methods_v3|doi:10.64898/2026.12.02.26369278": "brain_image_all_methods_v3|f0261f668ec06b9e",
+    "brain_image_all_methods_v3|pmid:43259717": "brain_image_all_methods_v3|f0261f668ec06b9e",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43259717": "brain_image_all_methods_v3|f0261f668ec06b9e",
+    "brain_image_all_methods_v3|title:a multimodal mri foundation model unifies lifespan brain charts and maps clinical deviations": "brain_image_all_methods_v3|f0261f668ec06b9e",
+    "brain_image_all_methods_v3|doi:10.64898/2026.12.02.26369423": "brain_image_all_methods_v3|3cdc00e1bb47ddb9",
+    "brain_image_all_methods_v3|pmid:43259750": "brain_image_all_methods_v3|3cdc00e1bb47ddb9",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43259750": "brain_image_all_methods_v3|3cdc00e1bb47ddb9",
+    "brain_image_all_methods_v3|title:brain age in children and adolescents test retest reliability across algorithms and mri acquisition protocols": "brain_image_all_methods_v3|3cdc00e1bb47ddb9",
+    "brain_image_all_methods_v3|doi:10.1016/j.media.2026.104447": "brain_image_all_methods_v3|3e9b031836196fa5",
+    "brain_image_all_methods_v3|pmid:43258192": "brain_image_all_methods_v3|3e9b031836196fa5",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43258192": "brain_image_all_methods_v3|3e9b031836196fa5",
+    "brain_image_all_methods_v3|title:high fidelity 3d multi slab diffusion mri using slab shifting for harmonized 3d acquisition and reconstruction with profile encoding networks sharpen": "brain_image_all_methods_v3|3e9b031836196fa5",
+    "brain_image_all_methods_v3|doi:10.64898/2026.11.28.26368855": "brain_image_all_methods_v3|cc072089757a0d6c",
+    "brain_image_all_methods_v3|pmid:43259767": "brain_image_all_methods_v3|cc072089757a0d6c",
+    "brain_image_all_methods_v3|url:https://pubmed.ncbi.nlm.nih.gov/43259767": "brain_image_all_methods_v3|cc072089757a0d6c",
+    "brain_image_all_methods_v3|title:assisting the radiologist lateralizing mri negative temporal lobe epilepsy using deep learning": "brain_image_all_methods_v3|cc072089757a0d6c"
   },
-  "updated_at": "2026-12-31T04:08:46.258265+00:00"
+  "updated_at": "2027-01-01T04:23:21.884147+00:00"
 }
